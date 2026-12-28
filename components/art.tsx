@@ -117,6 +117,6 @@ export function Badge({ className = 'badge' }: { className?: string }) {
   return <img src="/img/crest.webp" width={400} height={455} alt="" className={className} />
 }
 
-export function Picture({ photo, lazy = true }: { photo: Photo; lazy?: boolean }) {
-  return <img src={photo.src} width={photo.w} height={photo.h} alt={photo.alt} className="scene photo" loading={lazy ? 'lazy' : undefined} />
+export function Picture({ photo }: { photo: Photo }) {
+  return <img src={photo.src} width={photo.w} height={photo.h} alt={photo.alt} className="scene photo" />
 }

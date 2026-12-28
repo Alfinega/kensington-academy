@@ -20,7 +20,7 @@ export default function Gallery() {
       <section className="tiles">{gallery.map((g) => (
         <figure key={g.title}>{g.photo ? <Picture photo={g.photo} /> : <Scene art={g.art!} title={`Drawing: ${g.title}`} />}<figcaption><strong>{g.title}</strong>{g.text}</figcaption></figure>
       ))}</section>
-      <section className="band"><div className="wrap split"><h2>Why some faces are missing</h2><div><p className="lead">We only show a child when their family has said yes.</p><p>If you see your child here and would like the picture taken down, tell us and we remove it.</p><Sample>Sample rule, for the academy to confirm</Sample></div></div></section>
+      <section className="band"><div className="wrap split"><h2>Why some faces are missing</h2><div><p className="lead">We only publish a photo of a child’s face when their family has said yes.</p><p>If you see your child here and would like the picture taken down, tell us and we remove it.</p><Sample>Sample rule, for the academy to confirm</Sample></div></div></section>
       <JoinBand />
     </>
   )

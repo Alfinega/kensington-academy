@@ -9,7 +9,7 @@ export const metadata: Metadata = { title: 'Tournaments' }
 export default function Tournaments() {
   return (
     <>
-      <PageHead title="Bigger pitches, further from home" tone="navy">Our players have travelled to Kenya and to South Africa with the team.</PageHead>
+      <PageHead title="Bigger pitches, further from home" tone="navy">Our players have travelled to Kenya and South Africa to play.</PageHead>
       <section className="feature">
         <Scene art="bus" title="Drawing of the team bus on a red earth road" />
         <div className="featuretext">
