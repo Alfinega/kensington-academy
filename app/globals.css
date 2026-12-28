@@ -62,7 +62,7 @@ svg, img { display: block; max-width: 100% }
 .herotext .acts { margin-top: 18px }
 .goal { position: relative; max-width: 1180px; margin: clamp(22px, 3vw, 40px) auto 0; width: calc(100% - 2 * var(--gutter)); border: solid #fff; border-width: 14px 14px 0; border-radius: 6px 6px 0 0; padding: 0 1.5% 7%; }
 .net { position: absolute; inset: 0; opacity: .6; background: repeating-linear-gradient(90deg, transparent 0 26px, #fff 26px 28px), repeating-linear-gradient(0deg, transparent 0 26px, #fff 26px 28px) }
-.line { position: relative; display: flex; align-items: flex-start; justify-content: space-between; margin-top: -10px }
+.pegs { position: relative; display: flex; align-items: flex-start; justify-content: space-between; margin-top: -10px }
 .shirt { transform-origin: 50% 0; animation: sway 2.6s ease-in-out 2 }
 .shirt svg { width: 100%; height: auto; overflow: visible }
 .num { font-family: var(--head) }

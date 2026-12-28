@@ -20,7 +20,7 @@ export default function Home() {
         </div>
         <div className="goal" role="img" aria-label="Six football shirts pegged to the crossbar of a goal, from a tiny one numbered 3 to a full-size one numbered 17">
           <div className="net" />
-          <div className="line">{line.map((n, i) => <div key={n} className={`shirt s${i}`}><Shirt n={n} away={i % 2 === 1} /></div>)}</div>
+          <div className="pegs">{line.map((n, i) => <div key={n} className={`shirt s${i}`}><Shirt n={n} away={i % 2 === 1} /></div>)}</div>
           <Ball className="ball" />
         </div>
       </section>
