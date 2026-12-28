@@ -54,7 +54,7 @@ export const photos: Record<'ground' | 'tour', Photo> = {
 export type Video = { id: string; title: string; text: string; photo?: Photo; art?: Art }
 export const videos: Video[] = [
   { id: '7T8RI_LybMU', title: 'Chipukizi Cup, 2022', text: 'A match against Express Soccer Academy, 3 and a half minutes', art: 'goal' },
-  { id: 'jxLJOnC8420', title: 'At the stadium', text: 'The players in the stands, 30 seconds', photo: photos.tour },
+  { id: 'jxLJOnC8420', title: 'At the stadium', text: 'By the pitch at a tournament stadium, 30 seconds', photo: photos.tour },
   { id: 'ay56u4shkf0', title: 'Training match', text: 'A few seconds of play on the grass', photo: photos.ground },
 ]
 

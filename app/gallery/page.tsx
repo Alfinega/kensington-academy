@@ -9,7 +9,7 @@ export const metadata: Metadata = { title: 'Gallery' }
 export default function Gallery() {
   return (
     <>
-      <PageHead title="Pictures from the pitch" tone="orange">Videos and pictures from the academy’s own pages. Drawings hold the other places until families have agreed to more photos.</PageHead>
+      <PageHead title="Pictures from the pitch" tone="orange">Videos and pictures from the academy’s own pages. Drawings hold the other places until families have agreed to photos of their children.</PageHead>
       <section className="band">
         <div className="wrap">
           <h2>Watch us play</h2>
