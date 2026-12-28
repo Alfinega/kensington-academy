@@ -18,6 +18,7 @@ export default function Contact() {
             <dt>Phone</dt><dd>{site.phone || <Sample>Number to come from the academy</Sample>}</dd>
             <dt>WhatsApp</dt><dd>{site.whatsapp || <Sample>Number to come from the academy</Sample>}</dd>
             <dt>Email</dt><dd>{site.email || <Sample>Address to come from the academy</Sample>}</dd>
+            <dt>Online</dt><dd>{site.socials.map((s, i) => <span key={s.name}>{i > 0 && ', '}<a href={s.href}>{s.name}</a></span>)}</dd>
             <dt>Ground</dt><dd>{site.area}</dd>
             <dt>Landmark</dt><dd><Sample>The nearest stage, shop or church</Sample></dd>
           </dl>

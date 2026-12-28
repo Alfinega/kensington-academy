@@ -9,3 +9,17 @@
 | "Together we grow", and the three headings under it | Post, 25 December 2026 |
 | East Africa Chipukizi Cup in Kenya, home by 17 December 2026 | Posts, 17 and 25 December 2026 |
 | Met the coaches of Maluka Football Antwerp | Post, 29 November 2026 |
+
+**P-003 (2026-12-29). More facts, read on public pages on 28 December 2026.** The academy still has to confirm them.
+| Fact | Source |
+|---|---|
+| On the list of approved academies as Kensington Academy Limited, Kampala, Grade 3 | FUFA list, March 2026 |
+| Over 150 young people trained in one holiday; plans for a first international tournament | NTV Uganda |
+| Under 11 champions, Chipukizi Cup, 2022 | Titles on the academy's YouTube channel |
+| Under 13: 1 to 0 and 2 to 0 in the group, then the round of 16, December 2026 | The academy's posts |
+| Boots and equipment given through the Kensington Foundation, 26 December 2026 | The academy's Instagram |
+| Tours to South Africa, IberCup 2026 | The academy's YouTube, Instagram and X |
+| "Every player has their own journey..." | The academy's Google listing |
+| "Yes we can", and the crest | The academy's Facebook page |
+
+Different on different pages, so left to the academy: the full name, the youngest age and the web address. Contact details stay off until the academy says which to publish.

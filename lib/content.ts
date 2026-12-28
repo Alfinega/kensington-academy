@@ -19,8 +19,44 @@ export const site = {
   whatsapp: '',
   phone: '',
   email: '',
-  socials: [{ name: 'X', href: 'https://x.com/kensingtonfoot2' }],
+  socials: [
+    { name: 'Instagram', href: 'https://www.instagram.com/kensington_football_academy/' },
+    { name: 'Facebook', href: 'https://www.facebook.com/profile.php?id=100076117830178' },
+    { name: 'YouTube', href: 'https://www.youtube.com/@kensingtonfootballacademy2693' },
+    { name: 'TikTok', href: 'https://www.tiktok.com/@kensington24' },
+    { name: 'X', href: 'https://x.com/kensingtonfoot2' },
+  ],
 }
+
+/** Found in public sources in December 2026, each with where it was read. */
+export const record = [
+  { title: 'Approved by FUFA', text: 'On the football federation’s list of academies as Kensington Academy, Kampala, Grade 3.', source: 'FUFA list of academies, March 2026' },
+  { title: 'Champions in 2022', text: 'Winners of the under 11 cup at the East Africa Chipukizi Cup.', source: 'The academy’s YouTube channel' },
+  { title: 'More than 150 players', text: 'Young people training with us in a single holiday.', source: 'NTV Uganda' },
+]
+
+/** The academy's own words, from its public Google listing. */
+export const ownWords = 'Every player has their own journey. Our role is to develop the fundamentals, build confidence, and help players believe in themselves every step of the way.'
+
+export const press = [
+  { title: 'Over 150 young people train with the academy', by: 'NTV Uganda', href: 'https://www.youtube.com/watch?v=qsDlhYkexbg' },
+  { title: 'The academy plans its first international tournament', by: 'NTV Uganda', href: 'https://www.youtube.com/watch?v=91olywDQYBs' },
+]
+
+export type Photo = { src: string; w: number; h: number; alt: string }
+/** Taken from the academy's own videos. No child's face can be made out and no name can be read. */
+export const photos: Record<'ground' | 'tour', Photo> = {
+  ground: { src: '/img/ground.webp', w: 1280, h: 660, alt: 'A wide view of a training match on grass, with players in orange and yellow a long way off and Kampala rooftops behind the wall' },
+  tour: { src: '/img/tour.webp', w: 480, h: 360, alt: 'Players in orange Kensington jackets, seen from behind, watching from the side of a stadium pitch' },
+}
+
+/** Played from the academy's own channel, and only after a tap. */
+export type Video = { id: string; title: string; text: string; photo?: Photo; art?: Art }
+export const videos: Video[] = [
+  { id: '7T8RI_LybMU', title: 'Chipukizi Cup, 2022', text: 'A match against Express Soccer Academy, 3 and a half minutes', art: 'goal' },
+  { id: 'jxLJOnC8420', title: 'At the stadium', text: 'The players in the stands, 30 seconds', photo: photos.tour },
+  { id: 'ay56u4shkf0', title: 'Training match', text: 'A few seconds of play on the grass', photo: photos.ground },
+]
 
 export type Group = {
   slug: string
@@ -78,13 +114,21 @@ export type Post = {
 
 export type Art = 'bus' | 'boots' | 'pitch' | 'whistle' | 'bibs' | 'goal'
 
-/** The first two are drawn from the academy's own public posts. The third shows how a parent notice looks. */
+/** Drawn from the academy's own public posts, newest first. The last one shows how a parent notice looks. */
 export const posts: Post[] = [
+  { slug: 'boots-for-players', date: '2026-12-26', dateText: '26 December 2026', art: 'boots',
+    title: 'Boots and kit for young players',
+    intro: 'The Kensington Foundation gave football boots and equipment to children this Christmas.',
+    body: [
+      'Through the Kensington Foundation, we gave football boots and equipment to young players on 26 December.',
+      'Thank you to everyone who helped.',
+    ] },
   { slug: 'chipukizi-cup-2026', date: '2026-12-17', dateText: '17 December 2026', art: 'bus',
     title: 'Home from the Chipukizi Cup in Kenya',
-    intro: 'Our players are back in Uganda after the East Africa Chipukizi Cup.',
+    intro: 'Our under 13 boys reached the round of 16 at the East Africa Chipukizi Cup.',
     body: [
       'Our team travelled to Kenya for the East Africa Chipukizi Cup 2026 and is now safely home in Kampala.',
+      'Our under 13 boys won their first two group games, 1 to 0 against Buruburu and 2 to 0 against Mid City Football Academy, and went on to the round of 16.',
       'For the players it meant opening ceremonies, hard matches against talented teams, and new friendships on and off the pitch. They represented Uganda, and every match taught them something.',
       'Thank you to the players, coaches, parents and supporters who made the trip possible.',
     ] },
@@ -100,13 +144,19 @@ export const posts: Post[] = [
     body: ['The academy will give its first training date for 2027, the kit to bring and the time to arrive.'] },
 ]
 
-export type Trip = { name: string; when: string; where: string; text: string; sample?: boolean; result?: string }
+export type Trip = { name: string; when: string; where: string; text: string; sample?: boolean }
 export const trips: Trip[] = [
   { name: 'East Africa Chipukizi Cup', when: 'December 2026', where: 'Kenya',
-    text: 'Our players took on talented teams and represented Uganda.',
-    result: 'Results and age groups to come from the academy' },
+    text: 'Our under 13 boys won their first two group games and reached the round of 16.' },
   { name: 'Your next tournament', when: 'Date to be set', where: 'Place to be set', sample: true,
     text: 'Each trip gets its own card, with the squad’s age group, travel dates and what parents need to sign.' },
+]
+
+/** Read on the academy's own accounts. Years and results still missing are for the academy to add. */
+export const past = [
+  { name: 'IberCup', when: '2026', text: 'A youth tournament abroad, named on the academy’s Instagram and X pages.', sample: 'Place and result to come from the academy' },
+  { name: 'Johannesburg tour', when: '', text: 'Our players travelled to South Africa.', sample: 'Year and results to come from the academy' },
+  { name: 'East Africa Chipukizi Cup', when: '2022', text: 'Our under 11 team came home as champions.' },
 ]
 
 export const coaches = [
@@ -126,6 +176,7 @@ export const bring = ['Boots or trainers', 'Shin pads and long socks', 'A full b
 
 export const faqs: { q: string; a: string; sample?: boolean }[] = [
   { q: 'What ages do you take?', a: 'Boys and girls from 3 to 17 years old.' },
+  { q: 'When do you train?', a: 'After school and at weekends. The days and times for each group are in the table above, and the academy is still confirming them.' },
   { q: 'Does my child need experience?', a: 'No. Groups are made by age first, and coaches adjust the drills to each player.', sample: true },
   { q: 'What does it cost?', a: 'The academy’s fees will go here, with what they include and how to pay.', sample: true },
   { q: 'What happens when it rains?', a: 'The training notice at the top of the For parents page changes, and a message goes out to parents.', sample: true },
@@ -139,13 +190,13 @@ export const safety = [
   { title: 'Someone to tell', text: 'A named child safety lead takes every worry seriously, from a player or a parent.' },
 ]
 
-export const gallery: { art: Art; title: string; text: string }[] = [
-  { art: 'goal', title: 'Saturday training', text: 'A wide picture of the whole pitch, taken from behind the goal' },
+export const gallery: { art?: Art; photo?: Photo; title: string; text: string }[] = [
+  { photo: photos.ground, title: 'Training match', text: 'Orange against yellow, on the grass' },
+  { photo: photos.tour, title: 'On tour', text: 'Kensington jackets at the side of a stadium pitch' },
   { art: 'boots', title: 'Small details', text: 'Boots, hands, a ball at someone’s feet' },
   { art: 'bus', title: 'On the road', text: 'The bus, the border, the first look at the stadium' },
   { art: 'bibs', title: 'Match day', text: 'Kit laid out before the players arrive' },
   { art: 'whistle', title: 'Coaches at work', text: 'A coach talking, with players seen from behind' },
-  { art: 'pitch', title: 'Home ground', text: 'The pitch from above or from the gate, so parents know the place' },
 ]
 
 export const nav = [

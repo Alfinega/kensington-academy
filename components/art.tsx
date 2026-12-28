@@ -1,4 +1,4 @@
-import type { Art } from '@/lib/content'
+import type { Art, Photo } from '@/lib/content'
 
 /* Every drawing here is original and flat: no gradients, no ids, so any of them can repeat on a page. */
 const O = '#f2640c', OD = '#c94a04', N = '#141d44', ND = '#0c1330', SKY = '#a9dbf1', W = '#fff', EARTH = '#b4502c', G = '#4f9a4a', GD = '#3a7d3c'
@@ -112,12 +112,11 @@ export function Scene({ art, title }: { art: Art; title?: string }) {
   )
 }
 
-/** Stand-in for the academy's own crest. */
-export function Badge() {
-  return (
-    <svg viewBox="0 0 48 56" aria-hidden="true" focusable="false" className="badge">
-      <path d="M2 2h44v28q0 16-22 24Q2 46 2 30Z" fill={N} /><path d="M6 6h36v5H6zm0 9h36v5H6z" fill={O} />
-      <path d="M15 24h6v8l7-8h7l-8 9 9 12h-8l-6-8-1 1v7h-6Z" fill={W} />
-    </svg>
-  )
+/** The academy's own crest, from its Facebook page. The original file should replace it. */
+export function Badge({ className = 'badge' }: { className?: string }) {
+  return <img src="/img/crest.webp" width={400} height={455} alt="" className={className} />
+}
+
+export function Picture({ photo, lazy = true }: { photo: Photo; lazy?: boolean }) {
+  return <img src={photo.src} width={photo.w} height={photo.h} alt={photo.alt} className="scene photo" loading={lazy ? 'lazy' : undefined} />
 }

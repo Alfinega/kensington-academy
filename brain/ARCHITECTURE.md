@@ -9,3 +9,6 @@
 - `scripts/`: site checks, a list of stand-ins, and a single-file preview.
 
 **A-002 (2026-12-28).** Vercel builds branch `alffy` and serves only `out/`. `vercel.json` sets four security headers. This folder is never served.
+
+## Added 2026-12-29 (C-006)
+- `public/img/` holds the crest and two pictures. `components/Videos.tsx` shows a picture with a play button, and puts in a `youtube-nocookie.com` frame only after a tap.

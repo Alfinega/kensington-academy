@@ -1,21 +1,28 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { PageHead, JoinBand, Sample } from '@/components/ui'
-import { trips } from '@/lib/content'
-import { Scene } from '@/components/art'
+import { past, photos, trips } from '@/lib/content'
+import { Picture, Scene } from '@/components/art'
 
 export const metadata: Metadata = { title: 'Tournaments' }
 
 export default function Tournaments() {
   return (
     <>
-      <PageHead title="Bigger pitches, further from home" tone="navy">Our players have travelled as far as Kenya to compete.</PageHead>
+      <PageHead title="Bigger pitches, further from home" tone="navy">Our players have travelled to Kenya and to South Africa with the team.</PageHead>
       <section className="feature">
         <Scene art="bus" title="Drawing of the team bus on a red earth road" />
         <div className="featuretext">
           <p className="when">{trips[0].when}, {trips[0].where}</p><h2>{trips[0].name}</h2><p className="lead">{trips[0].text}</p>
-          <p><Sample>{trips[0].result}</Sample></p>
           <Link href="/news/chipukizi-cup-2026/" className="btn navy">Read about the trip</Link>
+        </div>
+      </section>
+      <section className="feature flip">
+        <Picture photo={photos.tour} />
+        <div className="featuretext">
+          <h2>Where we have been</h2>
+          <ul className="past">{past.map((t) => <li key={t.name + t.when}><h3>{t.name}{t.when && `, ${t.when}`}</h3><p>{t.text}</p>{t.sample && <Sample>{t.sample}</Sample>}</li>)}</ul>
+          <p><Link href="/gallery/">Watch the videos</Link></p>
         </div>
       </section>
       <section className="band sun">

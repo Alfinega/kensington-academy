@@ -1,12 +1,13 @@
 import Link from 'next/link'
 import { Shirt, Ball, Hills, Scene } from '@/components/art'
 import { AgeFinder, JoinBand, Sample } from '@/components/ui'
-import { site, promises, promisesAreSample, newsIsDraft, posts } from '@/lib/content'
+import { site, promises, promisesAreSample, newsIsDraft, posts, record } from '@/lib/content'
 
 const line = [3, 6, 9, 12, 15, 17]
 
 export default function Home() {
-  const [first, ...rest] = posts.filter((p) => !p.sample)
+  const first = posts.find((p) => p.slug === 'chipukizi-cup-2026')!
+  const rest = posts.filter((p) => !p.sample && p !== first)
   return (
     <>
       <section className="hero">
@@ -38,6 +39,13 @@ export default function Home() {
           <h2>What we promise every player</h2>
           <dl className="promises three">{promises.map((p) => <div key={p.title}><dt>{p.title}</dt><dd>{p.text}</dd></div>)}</dl>
           {promisesAreSample && <Sample>Sample wording under each heading</Sample>}
+        </div>
+      </section>
+
+      <section className="band">
+        <div className="wrap">
+          <h2>What the academy has done so far</h2>
+          <ul className="record">{record.map((r) => <li key={r.title}><h3>{r.title}</h3><p>{r.text}</p><p className="quiet">Source: {r.source}</p></li>)}</ul>
         </div>
       </section>
 

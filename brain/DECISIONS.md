@@ -9,3 +9,7 @@
 - **D-008** No database. Nothing on the site needs one.
 - **D-009** While it is a preview, every page says so at the top, news is tagged as a draft, and `noindex` keeps search engines out. Crawling stays allowed so that they can read the `noindex`.
 - **D-010** Client notes stay outside this public repository.
+- **D-011 (2026-12-29), amends D-003** The academy's own crest and two pictures are used. Pictures here are wide or from behind, with one side view and one name on a shirt blurred. This repository is public and keeps its history, so pictures with faces stay out of it until the families agree.
+- **D-012** Videos stay on the academy's own channel. Nothing loads from YouTube until a visitor taps play. No video that is about one child is shown.
+- **D-013** Children's names, scorers included, stay off the site, even where the academy has posted them.
+- **D-014** Facts from public sources name the source on the page. Where sources disagree, the point stays with the academy.

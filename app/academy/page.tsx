@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import { PageHead, JoinBand, Sample } from '@/components/ui'
-import { Scene } from '@/components/art'
-import { coaches, promises } from '@/lib/content'
+import { Badge, Picture } from '@/components/art'
+import { coaches, ownWords, photos, press, promises, record } from '@/lib/content'
 
 export const metadata: Metadata = { title: 'The academy' }
 
@@ -13,9 +13,11 @@ export default function Academy() {
         <div className="wrap split">
           <div>
             <h2>Our story</h2>
-            <Sample>The academy’s own words go here</Sample>
+            <blockquote className="lead">{ownWords}</blockquote>
+            <p className="quiet">The academy’s own words, on its Google listing</p>
           </div>
           <div className="prose blank">
+            <Sample>Still to come from the academy</Sample>
             <p>Who started the academy, in which year, and what they saw that made them start.</p>
             <p>How many children came to the first session, and how many come now.</p>
             <p>One moment that parents still talk about.</p>
@@ -29,6 +31,18 @@ export default function Academy() {
         </div>
       </section>
       <section className="band">
+        <div className="wrap split crestrow">
+          <Badge className="crest" />
+          <div>
+            <h2>Yes we can</h2>
+            <p className="lead">The words on our crest.</p>
+            <dl className="facts wide-facts">{record.map((r) => <div key={r.title}><dt>{r.title}</dt><dd>{r.text} <span className="quiet">Source: {r.source}</span></dd></div>)}</dl>
+            <h3>In the news</h3>
+            <ul className="plain">{press.map((p) => <li key={p.href}><a href={p.href}>{p.title}</a>, {p.by}</li>)}</ul>
+          </div>
+        </div>
+      </section>
+      <section className="band">
         <div className="wrap">
           <h2>The people your child will meet</h2>
           <Sample>Names, photos and badges to come from the academy</Sample>
@@ -38,8 +52,8 @@ export default function Academy() {
         </div>
       </section>
       <section className="feature flip">
-        <Scene art="pitch" title="Drawing of a football pitch from above, with two teams set out" />
-        <div className="featuretext"><h2>Where we train</h2><p className="lead">Kisaasi Kyanja Road, Kampala.</p><p>A line on the pitch, the parking and the changing space will go here.</p><Sample /></div>
+        <Picture photo={photos.ground} />
+        <div className="featuretext"><h2>Where we train</h2><p className="lead">Kisaasi Kyanja Road, Kampala.</p><p>A line on the pitch, the parking and the changing space will go here.</p><Sample>Exact ground to come from the academy</Sample></div>
       </section>
       <JoinBand />
     </>
