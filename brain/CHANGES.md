@@ -1,0 +1,4 @@
+# Changes
+- **C-001 (2026-12-28)** First build: 10 main pages, 3 news stories, drawings, content file, checks. Files: all. Decisions D-001 to D-007. Verification V-001 to V-003.
+- **C-002 (2026-12-28)** Phone menu closes on a tap, current page marked, a live build stops while a stand-in is left. Files: `components/NavLinks.tsx`, `components/ui.tsx`, `app/globals.css`.
+- **C-003 (2026-12-28)** Made ready for a public address. Why: anyone can open it, and the academy has not approved it. The strip says it is not the official site, news and trial offers are tagged, the training notice says it is not real, every page has `noindex`, and Vercel sends security headers. Files: `components/ui.tsx`, `lib/content.ts`, `app/page.tsx`, `app/news/`, `app/parents/page.tsx`, `app/tournaments/page.tsx`, `app/robots.ts`, `vercel.json`, `scripts/check-site.mjs`. Decisions D-008 to D-010. Risks R-001, R-002. Verification V-004.

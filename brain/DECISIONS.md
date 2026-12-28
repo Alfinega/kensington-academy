@@ -1,0 +1,11 @@
+# Decisions
+- **D-001 (2026-12-28)** The name is "Kensington Academy", with "Football academy, Kampala" under it.
+- **D-002** Orange, navy, sky and sun colours, from the kit. Main picture: training shirts pegged to a crossbar, growing from 3 to 17, under the academy's own line.
+- **D-003** No photos of children and no copied crest. Drawings hold the places.
+- **D-004** The trial form asks for the parent's name and phone and the child's age only.
+- **D-005** The child safety page carries proposed wording. The academy publishes only what is true for it.
+- **D-006** Static export, so hosting stays open.
+- **D-007** No prices. The fees answer is a stand-in.
+- **D-008** No database. Nothing on the site needs one.
+- **D-009** While it is a preview, every page says so at the top, news is tagged as a draft, and `noindex` keeps search engines out. Crawling stays allowed so that they can read the `noindex`.
+- **D-010** Client notes stay outside this public repository.

@@ -1,0 +1,40 @@
+# Brain: Kensington Academy website
+
+Append-only. Never delete or overwrite a record: add a dated amendment or a new ID. Read every file here before changing code.
+
+This repository is public. Notes about people, meetings, money or anything the academy has not made public never go in it.
+
+```mermaid
+mindmap
+  root((Kensington Academy))
+    Who
+      Youth football academy
+      Kisaasi Kyanja Road, Kampala
+      Boys and girls 3 to 17
+    Site
+      Home with age finder
+      Academy
+      Training
+      Tournaments
+      News and 3 stories
+      Gallery
+      For parents
+      Book a trial
+      Contact
+      Child safety
+    Design
+      Orange and navy kit
+      Shirts on the crossbar
+      Sock hoops
+      Sofia Sans
+    Code
+      lib/content.ts
+      components
+      scripts
+      Vercel, branch alffy
+    Waiting on
+      The academy's own details
+      Its approval of the words
+```
+
+[[PROJECT]] · [[ARCHITECTURE]] · [[DECISIONS]] · [[CHANGES]] · [[RISKS]] · [[VERIFICATION]] · [[TASKS]] · [[SNAPSHOTS]]
