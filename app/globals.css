@@ -51,7 +51,8 @@ svg, img { display: block; max-width: 100% }
 .menu nav a:last-child { border: 0 }
 .menu :focus-visible { outline-color: var(--orange); box-shadow: none }
 @media (max-width: 1180px) { .wide { display: none } .menu { display: block } }
-@media (max-width: 460px) { .bar { gap: 10px } .bar > .btn { display: none } .brand strong { font-size: 1.55rem } }
+.bar > .btn, .menu { flex: none }
+@media (max-width: 560px) { .bar { gap: 10px } .bar > .btn { display: none } .brand strong { font-size: 1.55rem } }
 
 /* Hero: the academy's kit drying on the crossbar, sized from age 3 to 17 */
 .hero { position: relative; background: var(--sky); overflow: hidden }
