@@ -28,9 +28,9 @@ mindmap
       Sock hoops
       Sofia Sans
     Code
-      lib/content.ts
-      components
-      scripts
+      public_html, the site
+      tools, check and copy
+      cPanel, from this repo
       Vercel, branch alffy
     Waiting on
       The academy's own details

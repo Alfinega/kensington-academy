@@ -13,3 +13,7 @@
 - **D-012** Videos stay on the academy's own channel. Nothing loads from YouTube until a visitor taps play. No video that is about one child is shown.
 - **D-013** Children's names, scorers included, stay off the site, even where the academy has posted them.
 - **D-014** Facts from public sources name the source on the page. Where sources disagree, the point stays with the academy.
+- **D-015 (2026-12-29), replaces the Next.js part of A-001 and D-006** The site is plain HTML, CSS and one small script. Why: the owner needs it to go from this repository to any cPanel account with no Node app, no build and nothing to install. Next.js wrote plain pages too, but only after a build, so the repository itself could not be served, and pages were 2 to 5 times larger than they needed to be.
+- **D-016** The site stands in `public_html/`, the name cPanel uses, so `brain/`, `tools/` and `.git` are never inside a web folder. A subdomain points straight at it. The main domain, whose folder cPanel fixes, gets a copy through the Deploy button.
+- **D-017** The header and footer are written out on every page. That is the price of having no build step. `tools/check.py` fails when a page's copy differs.
+- **D-018** The Deploy button never overwrites another website. `tools/cpanel-deploy.sh` stops unless the folder is empty or already holds this site.

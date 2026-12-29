@@ -12,3 +12,11 @@
 
 ## Added 2026-12-29 (C-006)
 - `public/img/` holds the crest and two pictures. `components/Videos.tsx` shows a picture with a play button, and puts in a `youtube-nocookie.com` frame only after a tap.
+## A-003 (2026-12-29, C-009), replaces A-001 and A-002
+- `public_html/`: the whole website. One folder with an `index.html` for each page, `css/site.css`, `js/site.js`, `img/`, `fonts/`, `404.html`, `robots.txt`, `.htaccess`.
+- `public_html/js/site.js`: closes the phone menu, writes the trial message, loads a video after a tap. The WhatsApp number is its first setting.
+- `public_html/img/`: the crest and two pictures, and the original drawings as SVG files. `shirts.svg` holds the home and away shirt, and pages add the number.
+- `public_html/.htaccess`: the 404 page, security headers, caching, hidden files kept hidden. For Apache and LiteSpeed.
+- `.cpanel.yml` and `tools/cpanel-deploy.sh`: the copy step behind cPanel's Deploy button, for a main domain.
+- `tools/check.py`: checks after an edit, and with `--launch` the list of stand-ins. Python 3 only.
+- `vercel.json`: Vercel publishes `public_html/` as it is, with no framework and no build.
