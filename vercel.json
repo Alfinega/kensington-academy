@@ -5,6 +5,11 @@
   "buildCommand": "",
   "outputDirectory": "public_html",
   "trailingSlash": true,
+  "redirects": [
+    { "source": "/parents", "destination": "/join/", "permanent": true },
+    { "source": "/safety", "destination": "/join/", "permanent": true },
+    { "source": "/news/:story", "destination": "/news/", "permanent": true }
+  ],
   "headers": [
     {
       "source": "/(.*)",

@@ -21,3 +21,5 @@
 - `tools/check.py`: checks after an edit, and with `--launch` the list of stand-ins. Python 3 only.
 - `vercel.json`: Vercel publishes `public_html/` as it is, with no framework and no build.
 **A-004 (2026-12-29).** The test address, https://kensington.dev.alfinega.com, is served by Alffy's cPanel. Git Version Control cloned this repository into `kensington-academy`, and the subdomain's document root is `kensington-academy/public_html`, so a pull is the whole deployment. That hosting has no AutoSSL, so the certificate comes from Let's Encrypt through the acme.sh already on the account, whose scheduled job also renews it.
+
+**A-005 (2026-12-30). Pages after the second design.** Eight pages and a 404: home, academy, training, tournaments (shown as Matches and trips), news, gallery (Pictures and videos), join, contact (Find us). `/parents/`, `/safety/` and the four `/news/<story>/` addresses redirect, in `.htaccess` for cPanel and in `vercel.json` for Vercel. The form on Join us writes a message on the visitor's device and offers WhatsApp, SMS or email; the site stores nothing. Pictures are WebP with a 560 pixel copy for phones. Still no build step.

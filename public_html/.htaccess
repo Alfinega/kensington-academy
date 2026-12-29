@@ -4,6 +4,10 @@ Options -Indexes
 AddDefaultCharset UTF-8
 ErrorDocument 404 /404.html
 
+# Addresses from the first preview lead to the page that took over.
+RedirectMatch 301 "^/(parents|safety)(/.*)?$" "/join/"
+RedirectMatch 301 "^/news/[a-z0-9-]+/?$" "/news/"
+
 # Hidden files stay hidden. .well-known is left open, because cPanel uses it to renew the https certificate.
 RedirectMatch 404 "/\.(?!well-known(/|$))"
 

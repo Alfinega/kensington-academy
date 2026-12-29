@@ -17,3 +17,14 @@
 - **D-016** The site stands in `public_html/`, the name cPanel uses, so `brain/`, `tools/` and `.git` are never inside a web folder. A subdomain points straight at it. The main domain, whose folder cPanel fixes, gets a copy through the Deploy button.
 - **D-017** The header and footer are written out on every page. That is the price of having no build step. `tools/check.py` fails when a page's copy differs.
 - **D-018** The Deploy button never overwrites another website. `tools/cpanel-deploy.sh` stops unless the folder is empty or already holds this site.
+
+**D-019 (2026-12-30). The design idea: a sentence that grows.** The academy wrote "Let them play, let them smile, let them grow." The home page opens with those words over three of its own photos. Each photo and each phrase is bigger than the one before, like children lined up by height. Everything else stays quiet.
+- Colour: the current match shirt. Yellow `#ffd21f`, shirt blue `#1c3f94`, ink `#12265e`, sock red `#d9232e`, tracksuit orange `#ff5a1f`, and the mint of the older kit `#74dcc8`. A page takes one kit colour.
+- Name: set as on the shirt chest, KENSINGTON over a line over ACADEMY.
+- Pictures: the academy's phone photos lead, square-cornered, at sizes they can carry. No drawings, no cards, no shadows, no gradients.
+- Words: the academy's own, or a plain fact with its source.
+Rejected: a full-width action photo with a headline on it (every club site has one, and the photos are too small for it); keeping the drawn shirts, hills and bus (they stood in for pictures we now have).
+
+**D-020 (2026-12-30). Children's faces may appear; replaces D-003, D-011 and D-013.** Reason: P-004. Limits that stay: no full name, age or school beside a face, no picture of a child hurt, upset or undressed, and the gallery page tells families how to have a picture taken down.
+
+**D-021 (2026-12-30). No stand-ins.** What the academy has not published is left out: training days, fees, staff names, trial rules, the safety policy. Pages For parents, Child safety and the four story pages are folded into Join, News and Matches, and their old addresses lead there.

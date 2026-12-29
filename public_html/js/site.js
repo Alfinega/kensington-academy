@@ -1,39 +1,31 @@
 /* Three small helpers. Every page still reads and links correctly without them. */
 
-/* The academy's WhatsApp number: digits only, with the country code, like 256700000000.
-   While it is empty, the trial form shows the message and sends nothing. */
-const WHATSAPP = ''
-
 /* 1. The phone menu closes once a link in it is chosen. */
 document.querySelectorAll('.menu a').forEach((link) => {
   link.addEventListener('click', () => link.closest('details').removeAttribute('open'))
 })
 
-/* 2. The trial form writes a WhatsApp message on the parent's own device. Nothing is stored. */
-const form = document.getElementById('trial-form')
+/* 2. The form on Join us writes a message, then the parent sends it from their own phone. Nothing is stored.
+   The number and the email are in the three links inside the form, in public_html/join/index.html. */
+const form = document.getElementById('ask-form')
 if (form) {
-  const live = /^\d{10,15}$/.test(WHATSAPP)
   const result = form.querySelector('.result')
   form.addEventListener('submit', (event) => {
     event.preventDefault()
     const value = (name) => form.elements[name].value.trim()
-    const age = form.elements.age
     const message = [
-      'Hello Kensington Academy, I would like to book a trial session.',
-      `Parent: ${value('parent')}`,
-      `Phone: ${value('phone')}`,
-      `Child’s age: ${age.value} (${age.selectedOptions[0].dataset.group})`,
-      value('note') && `Note: ${value('note')}`,
+      `Hello Kensington Academy, I am ${value('parent')}. My child is ${value('age')} and would like to join.`,
+      value('note'),
+      'Which group would that be, on which days, and what does it cost?',
     ].filter(Boolean).join('\n')
     result.querySelector('pre').textContent = message
-    if (live) {
-      result.querySelector('strong').textContent = 'Your message is ready. Send it on WhatsApp.'
-      const open = result.querySelector('a') || result.appendChild(document.createElement('a'))
-      open.className = 'btn'
-      open.textContent = 'Open WhatsApp'
-      open.href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(message)}`
-    }
+    const text = encodeURIComponent(message)
+    result.querySelectorAll('[data-send]').forEach((link) => {
+      const [address] = link.href.split('?')
+      link.href = address + (link.dataset.send === 'whatsapp' ? `?text=${text}` : link.dataset.send === 'sms' ? `?body=${text}` : `?subject=${encodeURIComponent('Joining the academy')}&body=${text}`)
+    })
     result.hidden = false
+    result.scrollIntoView({ block: 'nearest' })
   })
 }
 

@@ -37,4 +37,6 @@ mindmap
       Its approval of the words
 ```
 
+**Amendment, 2026-12-30.** The map above shows the first design. Now: eight pages (home, academy, training, matches and trips, news, pictures and videos, join, find us); design idea "Let them play, let them smile, let them grow" in the kit colours (D-019); the academy's own material is in use (P-004); waiting on T-010.
+
 [[PROJECT]] · [[ARCHITECTURE]] · [[DECISIONS]] · [[CHANGES]] · [[RISKS]] · [[VERIFICATION]] · [[TASKS]] · [[SNAPSHOTS]]

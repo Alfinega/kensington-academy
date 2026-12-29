@@ -70,7 +70,7 @@ for f in pages:
         if not to: say('link with no address')
         elif to.startswith('/') and not exists(to): say(f'broken link {to}')
         elif to.startswith('#') and to[1:] not in ids: say(f'broken link {to}')
-        elif not re.match(r'/|#|https://', to): say(f'link must start with / or https://: {to}')
+        elif not re.match(r'/|#|https://|tel:|mailto:|sms:', to): say(f'link must start with /, https://, tel:, mailto: or sms:: {to}')
         if not a['text'].strip() and a.get('aria-hidden') != 'true': say(f'link with no words {to}')
     for e in page.find('input', 'select', 'textarea'):
         if 'label' not in e['up'] and not any(l.get('for') == e.get('id') for l in page.find('label')): say(f'field with no label {e.get("id")}')
@@ -78,6 +78,8 @@ for f in pages:
         src = e.get('src') or e.get('href')
         if src.startswith('http'): say(f'loads from outside: {src}')
         elif not exists(src): say(f'missing file {src}')
+        for part in (e.get('srcset') or '').split(','):
+            if part and not exists(part.split()[0]): say(f'missing file {part.split()[0]}')
         if e['tag'] == 'img' and 'alt' not in e: say(f'picture with no alt {src}')
     for part in ('HEADER', 'FOOTER'):
         if shared(text, part) != shared(first, part): say(f'the {part.lower()} differs from the home page')
@@ -93,7 +95,7 @@ for f in pages:
 css = (SITE / 'css/site.css').read_text()
 for u in re.findall(r'url\((/[^)]+)\)', css):
     if not exists(u): bad.append(f'site.css: missing file {u}')
-colour = {k: v if len(v) == 6 else ''.join(c * 2 for c in v) for k, v in re.findall(r'--(\w+): #(\w+)', css)}
+colour = {k: v if len(v) == 6 else ''.join(c * 2 for c in v) for k, v in re.findall(r'--(\w+): #(\w+)', css + '--white: #ffffff')}
 
 
 def light(h):
@@ -101,7 +103,7 @@ def light(h):
     return .2126 * r + .7152 * g + .0722 * b
 
 
-for a, b in [('navy', 'orange'), ('paper', 'navy'), ('navy', 'sky'), ('navy', 'sun'), ('soft', 'paper'), ('soft', 'sun')]:
+for a, b in [('ink', 'yellow'), ('blue', 'yellow'), ('ink', 'orange'), ('ink', 'mint'), ('white', 'blue'), ('white', 'ink'), ('soft', 'white'), ('red', 'white')]:
     x, y = sorted((light(colour[a]), light(colour[b])), reverse=True)
     if (x + .05) / (y + .05) < 4.5: bad.append(f'site.css: {a} on {b} is hard to read')
 

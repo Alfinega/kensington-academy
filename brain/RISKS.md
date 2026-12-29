@@ -8,3 +8,9 @@
 - **R-007 (2026-12-29)** The preview line and `noindex` must now be deleted on every page at launch. `tools/check.py` fails if a page keeps one without the other, and `--launch` fails while a stand-in is left. It cannot stop a push.
 - **R-008 (2026-12-29)** cPanel does not fetch from GitHub by itself. After a push, somebody presses Update from Remote, or the cPanel copy stays on the older version.
 - **R-003, amended 2026-12-29** No build stops an early launch any more. See R-007.
+
+**R-009 (2026-12-30).** Families agreed things with the academy, not with us. The academy should confirm that every family pictured is happy to be on a website. Until then the site stays hidden from search engines.
+
+**R-010 (2026-12-30).** The pictures are screen-size copies, 440 to 1200 pixels wide. They are sharp at the sizes used, but the originals would be better on large screens. Ask the academy for them.
+
+**R-011 (2026-12-30).** WhatsApp is offered on the academy's published phone number, but nobody has confirmed that the number uses WhatsApp. SMS, email and a call stand beside it for that reason.

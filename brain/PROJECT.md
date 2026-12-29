@@ -23,3 +23,16 @@
 | "Yes we can", and the crest | The academy's Facebook page |
 
 Different on different pages, so left to the academy: the full name, the youngest age and the web address. Contact details stay off until the academy says which to publish.
+
+**P-004 (2026-12-30). The academy opened its own material for the site.** Alffy was told by the academy that the site may use the pictures, videos and words on the academy's own public accounts. The facts now on the site come from there:
+| Fact | Source |
+|---|---|
+| About, vision, mission, values, ages 3 to 17 for boys and girls | The academy's poster, Facebook |
+| "Let them play, let them smile, let them grow." | Threads and X, 29 December 2026 |
+| Grade 3 academy certificate | FUFA certificate on the academy's Facebook page, and FUFA's list |
+| Chipukizi Cup, 7 to 13 December 2026, Arusha, Tanzania: four teams, 20 matches | The cup's own schedule page |
+| IberCup, Portugal, July 2026 | The academy's Facebook, YouTube and Google listing |
+| Under 11 cup, 2022. South Africa. Zambia | The academy's YouTube channel |
+| Phone, email, address, opening hours | The academy's Google listing and Facebook page |
+
+This corrects P-002 and P-003: the December 2026 cup was in Arusha, Tanzania. The academy's own post said Kenya; its poster and the cup's schedule say Arusha.

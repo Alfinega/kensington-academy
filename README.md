@@ -25,16 +25,17 @@ Then check that `https://` opens. Most accounts issue the certificate by themsel
 ## Change something
 
 - **Words:** edit the page itself. `public_html/training/index.html` is the page `/training/`.
-- **Group names, ages, days and times** stand in four places: the home page, Training, For parents, and the ages in the form on Book a trial.
+- **Pictures:** put a WebP in `public_html/img/` and point an `<img>` at it, with its real `width` and `height` and a line of `alt`. A picture over 680 pixels wide also has a small copy ending in `-s.webp`, named in `srcset`, so phones load less. In Pictures and videos, `--r` is ten times the width divided by the height.
+- **A video:** copy a `<div class="video">` block and change `data-video` to the code at the end of the YouTube address.
+- **News:** copy an `<article>` in `public_html/news/index.html` to the top.
 - **Header and footer** are written out on every page, between `HEADER` and `FOOTER` marks. Change them with find and replace across the folder.
-- **WhatsApp:** put the academy's number in the first lines of `public_html/js/site.js`. The trial form then opens WhatsApp with the message ready. Until then it shows the message and sends nothing. The site stores nothing.
-- **Colours and layout:** `public_html/css/site.css`.
+- **Phone, WhatsApp and email** stand in the footer, on Join us, on Find us and in the orange block above the footer. Search the folder for `788` and `gmail`.
+- **Colours and layout:** `public_html/css/site.css`. The six kit colours are at the top.
 - **After an edit:** `python3 tools/check.py` finds broken links, unclosed tags and pages whose header or footer differ. It needs Python 3 and nothing else.
 
 ## When the academy approves the site
 
-1. Replace every stand-in. `python3 tools/check.py --launch` lists them.
-2. On every page delete the preview line (`<p class="strip">`) and the `noindex` line, which keeps search engines out.
+On every page delete the preview line (`<p class="strip">`) and the `noindex` line, which keeps search engines out.
 
 ## Where things are
 
@@ -44,4 +45,4 @@ Then check that `https://` opens. Most accounts issue the certificate by themsel
 | `tools/` | The checker, and the copy step behind cPanel's Deploy button |
 | `brain/` | Project records, starting at `brain/README.md` |
 
-The test copy is at https://kensington.dev.alfinega.com, on Alffy's own cPanel, set up the first way. Vercel also publishes `public_html/` from the branch `alffy`, set in `vercel.json`. Fonts: Sofia Sans and Sofia Sans Extra Condensed, SIL Open Font License, in `public_html/fonts/`.
+The test copy is at https://kensington.dev.alfinega.com, on Alffy's own cPanel, set up the first way. Vercel also publishes `public_html/` from the branch `alffy`, set in `vercel.json`. Fonts: Sofia Sans and Sofia Sans Extra Condensed, SIL Open Font License, in `public_html/fonts/`. Pictures and videos belong to Kensington Football Academy.
