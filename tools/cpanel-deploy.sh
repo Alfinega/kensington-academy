@@ -4,7 +4,8 @@
 set -eu
 here="$(cd "$(dirname "$0")/.." && pwd)"
 from="$here/public_html"
-to="${1:-$HOME/public_html}"
+home="${HOME:-$(eval echo "~$(id -un)")}"
+to="${1:-$home/public_html}"
 mark="$to/.kensington-academy"
 
 # A domain that points straight at this repository's public_html is already up to date after a pull.
