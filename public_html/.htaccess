@@ -1,0 +1,30 @@
+# Settings for cPanel hosting (Apache or LiteSpeed). Nothing here needs changing.
+DirectoryIndex index.html
+Options -Indexes
+AddDefaultCharset UTF-8
+ErrorDocument 404 /404.html
+
+# Hidden files stay hidden. .well-known is left open, because cPanel uses it to renew the https certificate.
+RedirectMatch 404 "/\.(?!well-known(/|$))"
+
+<IfModule mod_mime.c>
+  AddType font/woff2 .woff2
+  AddType image/webp .webp
+  AddType image/svg+xml .svg
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "DENY"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+  # Pages, styles and scripts are checked for a newer copy on each visit. Pictures and fonts are kept for a week.
+  Header set Cache-Control "no-cache"
+  <FilesMatch "\.(webp|png|svg|woff2)$">
+    Header set Cache-Control "public, max-age=604800"
+  </FilesMatch>
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript image/svg+xml
+</IfModule>

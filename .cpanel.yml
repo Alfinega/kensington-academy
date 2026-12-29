@@ -1,0 +1,5 @@
+---
+# cPanel's "Deploy HEAD Commit" button runs this. It copies the site into the main domain's folder.
+deployment:
+  tasks:
+    - /bin/bash tools/cpanel-deploy.sh

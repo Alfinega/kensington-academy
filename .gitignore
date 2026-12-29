@@ -1,7 +1,8 @@
-node_modules
-.next
-out
-preview
-*.tsbuildinfo
-next-env.d.ts
+# Files that cPanel puts beside the site
+cgi-bin/
+.well-known/
+.ftpquota
+error_log
+.kensington-academy
 .env*
+__pycache__/
