@@ -11,6 +11,7 @@
   --gutter: clamp(18px, 3.4vw, 56px); --gap: clamp(56px, 8vw, 116px);
 }
 * { box-sizing: border-box; min-width: 0 }
+[hidden] { display: none !important }
 html { -webkit-text-size-adjust: 100% }
 body { margin: 0; background: #fff; color: var(--ink); font: 400 1.0938rem/1.55 var(--body); overflow-x: clip }
 h1, h2, h3, .big { font-family: var(--head); font-weight: 850; line-height: .94; margin: 0; text-wrap: balance; letter-spacing: -.008em }

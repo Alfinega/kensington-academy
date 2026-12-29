@@ -19,3 +19,13 @@
   - Real browser: the phone menu opens, age 14 shows Under 15, the trial form starts with no age, writes the right message and sends nothing: VERIFIED at 500 and 1440 wide.
   - All three videos play in desktop Chrome, one at a time: VERIFIED. This closes the third video left open in V-006.
   - A real phone: NOT VERIFIED.
+- **V-009 (2026-12-30, C-013 and C-014)**
+  - `python3 tools/check.py --launch`: VERIFIED, 9 pages, 325 links, 0 stand-ins, all checks passed.
+  - Every page at 320, 390, 768, 1024, 1121 and 1440 wide in Chromium, 54 checks: VERIFIED, no sideways scrolling, no script errors. Looked at by eye at 390, 768, 1130, 1440 and 1920. Two faults found and fixed: overlap in the first block on tablets, one oversized gallery picture.
+  - Form on Join us: VERIFIED, an empty form is stopped; the WhatsApp, SMS and email links carry the right words. Nothing was sent. Whether the number uses WhatsApp: NOT VERIFIED (R-011).
+  - Phone menu, and one video open at a time: VERIFIED.
+  - cPanel copy: VERIFIED, 91 files over https identical to the repository, 404 works, http goes to https, six old addresses lead on.
+  - Vercel copy: VERIFIED, same home page, old addresses lead on.
+  - The six videos: PARTIALLY VERIFIED. YouTube answers that each is public and may be embedded. Playing them: NOT VERIFIED, because YouTube refuses the test browser every video, including one that played in V-008.
+  - First load on a phone: home about 730 KB, gallery about 1.9 MB.
+  - A real phone: NOT VERIFIED.

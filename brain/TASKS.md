@@ -14,6 +14,7 @@
 - **T-007, amended 2026-12-29** All three videos play in desktop Chrome, see V-008. A real phone is still open.
 - **T-009 (2026-12-29)** Try the Deploy button on a real main domain when the academy's own hosting is ready. Open.
 
+- **T-007, amended 2026-12-30** The six videos of the second design, and the site as a whole, still need a look on a real phone. Open.
 - **T-010 (2026-12-30)** The academy confirms: WhatsApp on the phone number; what the IberCup medals were for; the full name (Kensington Academy or Kensington Football Academy); training days and fees; that every family pictured agrees. Open.
 - **T-011 (2026-12-30)** Collect the pictures and captions from the accounts that need a sign-in, and swap in original files. Open.
 - **T-012 (2026-12-30)** A child safety page, once the academy has its own policy to publish. Open.
