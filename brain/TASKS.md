@@ -11,3 +11,5 @@
 - **T-007, amended 2026-12-29** Two of three videos play in desktop Chrome, see V-006. A real phone is still open.
 - **T-002, amended 2026-12-29** The list now comes from `python3 tools/check.py --launch`.
 - **T-008 (2026-12-29)** The owner decides whether the Vercel address stays once the cPanel copy is in use. Open.
+- **T-007, amended 2026-12-29** All three videos play in desktop Chrome, see V-008. A real phone is still open.
+- **T-009 (2026-12-29)** Try the Deploy button on a real main domain when the academy's own hosting is ready. Open.

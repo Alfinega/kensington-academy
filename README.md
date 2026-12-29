@@ -18,7 +18,7 @@ You need the repository's address, `https://github.com/Alfinega/kensington-acade
 
 **With no Git on the account:** press **Code**, then **Download ZIP** on GitHub, and upload what is inside `public_html/` with cPanel's **File Manager**. Turn on **Show Hidden Files** there, so that `.htaccess` goes too.
 
-Then turn on **Force HTTPS Redirect** for the domain in **Domains**, once its certificate is there.
+Then check that `https://` opens. Most accounts issue the certificate by themselves within a few hours. If yours does not, look for **SSL/TLS Status** or your host's own SSL tool in cPanel. Once it opens, turn on **Force HTTPS Redirect** for the domain in **Domains**.
 
 **To bring in later changes:** Git Version Control, **Manage**, **Pull or Deploy**, **Update from Remote**. On a main domain, press **Deploy HEAD Commit** after it.
 
@@ -44,4 +44,4 @@ Then turn on **Force HTTPS Redirect** for the domain in **Domains**, once its ce
 | `tools/` | The checker, and the copy step behind cPanel's Deploy button |
 | `brain/` | Project records, starting at `brain/README.md` |
 
-Vercel also publishes `public_html/` from the branch `alffy`, set in `vercel.json`. Fonts: Sofia Sans and Sofia Sans Extra Condensed, SIL Open Font License, in `public_html/fonts/`.
+The test copy is at https://kensington.dev.alfinega.com, on Alffy's own cPanel, set up the first way. Vercel also publishes `public_html/` from the branch `alffy`, set in `vercel.json`. Fonts: Sofia Sans and Sofia Sans Extra Condensed, SIL Open Font License, in `public_html/fonts/`.

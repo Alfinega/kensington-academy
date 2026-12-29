@@ -10,3 +10,12 @@
   - Words, links, classes, form fields and headings, compared by a script on all 14 pages and the 404 page: VERIFIED, the same on every page. The one difference is that the old 404 page carried `noindex` twice.
   - Full-page pictures, old beside new: VERIFIED, no visible difference on home, gallery, training and news at 1440 wide, home and news at 500 wide.
   - `tools/cpanel-deploy.sh` in throwaway folders: VERIFIED. It copies into an empty folder and over its own copy, stops at another website, keeps a copy of an older `.htaccess`, and does nothing where a domain already serves this repository.
+- **V-007, amended 2026-12-29** The comparison script missed one fault, a preselected age in the trial form. See C-010.
+- **V-008 (2026-12-29, C-010 to C-012)** On https://kensington.dev.alfinega.com:
+  - All 33 public files fetched over https and compared with the repository: VERIFIED, none differ. Certificate from Let's Encrypt until 29 March 2027, renewal around 26 February.
+  - An unknown page gives the site's own 404 page; `/brain/README.md`, `/.htaccess` and `/.git/config` are refused; `/academy` leads to `/academy/`; security headers and caching are present; the home page travels as 3.4 KB: VERIFIED.
+  - Pull from GitHub with cPanel's own update call, twice: VERIFIED, the new commit was served.
+  - Deploy button: PARTIALLY VERIFIED. It ran and rightly had nothing to copy. The same script copied the site into another folder on that server without a difference. A real main domain: NOT VERIFIED.
+  - Real browser: the phone menu opens, age 14 shows Under 15, the trial form starts with no age, writes the right message and sends nothing: VERIFIED at 500 and 1440 wide.
+  - All three videos play in desktop Chrome, one at a time: VERIFIED. This closes the third video left open in V-006.
+  - A real phone: NOT VERIFIED.

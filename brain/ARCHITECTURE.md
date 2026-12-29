@@ -20,3 +20,4 @@
 - `.cpanel.yml` and `tools/cpanel-deploy.sh`: the copy step behind cPanel's Deploy button, for a main domain.
 - `tools/check.py`: checks after an edit, and with `--launch` the list of stand-ins. Python 3 only.
 - `vercel.json`: Vercel publishes `public_html/` as it is, with no framework and no build.
+**A-004 (2026-12-29).** The test address, https://kensington.dev.alfinega.com, is served by Alffy's cPanel. Git Version Control cloned this repository into `kensington-academy`, and the subdomain's document root is `kensington-academy/public_html`, so a pull is the whole deployment. That hosting has no AutoSSL, so the certificate comes from Let's Encrypt through the acme.sh already on the account, whose scheduled job also renews it.
