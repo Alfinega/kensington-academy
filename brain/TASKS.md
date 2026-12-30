@@ -22,3 +22,7 @@
 - **T-013 (2026-12-30)** The academy confirms: the two under 13 results that differ, who travelled to Spain, and this holiday's training days. Open.
 
 - **T-014 (2026-12-30)** Swap the two small cutouts for ones made from original photos, once the academy sends them (R-012). Open.
+
+- **T-009, amended 2026-12-30** Done. The Deploy button worked on the real main domain.
+- **T-015 (2026-12-30)** Before 16 July 2027, see that the certificate has renewed. Open.
+- **T-016 (2026-12-30)** Tell Google about the site: Search Console, and the website link on the academy's Google listing. Open, the owner decides.

@@ -11,3 +11,5 @@
 **S-007 (2026-12-30).** Third design live from `alffy` on both addresses, commit `ca241e4`.
 
 **S-008 (2026-12-30). Before going public.** Commit `263560b`, the third design with its preview marks.
+
+**S-009 (2026-12-30).** Public at https://kensingtonug.com, commit `293b28a`. Before it, the domain showed only Namecheap's parking page, which is still in its folder, unused.

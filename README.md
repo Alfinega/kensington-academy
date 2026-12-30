@@ -46,4 +46,4 @@ The site's address is https://kensingtonug.com. It stands in the head of every p
 | `tools/` | The checker, and the copy step behind cPanel's Deploy button |
 | `brain/` | Project records, starting at `brain/README.md` |
 
-The test copy is at https://kensington.dev.alfinega.com, on Alffy's own cPanel, set up the first way. Vercel also publishes `public_html/` from the branch `alffy`, set in `vercel.json`. Fonts: Sofia Sans and Sofia Sans Extra Condensed, SIL Open Font License, in `public_html/fonts/`. Pictures and videos belong to Kensington Football Academy.
+The public site is https://kensingtonug.com, on the academy's own cPanel, set up the second way. The test copy is at https://kensington.dev.alfinega.com, on Alffy's own cPanel, set up the first way. Vercel also publishes `public_html/` from the branch `alffy`, set in `vercel.json`. Fonts: Sofia Sans and Sofia Sans Extra Condensed, SIL Open Font License, in `public_html/fonts/`. Pictures and videos belong to Kensington Football Academy.

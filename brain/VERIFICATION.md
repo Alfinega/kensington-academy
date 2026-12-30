@@ -39,3 +39,11 @@
   - First attempt to copy the design into the repository: FAILED, the copy tool was missing, and the checker had passed the old pages. Copied again, compared file by file, checked again.
   - A real phone, Safari and Firefox: NOT VERIFIED. Live check: V-013.
 - **V-013 (2026-12-30, C-016, live at commit ca241e4)** cPanel copy: VERIFIED, 98 files over https identical to the repository, 404 works, http goes to https, old addresses lead on. Vercel copy: VERIFIED for the home page, the stylesheet and one new picture. Live home page looked at in desktop Chrome at 1440: VERIFIED. The six videos: their codes are unchanged since V-011 and were not played again. A real phone: NOT VERIFIED (T-007).
+
+- **V-014 (2026-12-30, C-017 and C-018, public at commit 293b28a)**
+  - `python3 tools/check.py --launch`: VERIFIED, 9 pages, 326 links, all checks passed. The copy step tried on a parking page (copies, deletes nothing) and on another website (stops): VERIFIED.
+  - https://kensingtonug.com: VERIFIED, 100 files over https identical to the repository. http and www lead to https without www, old addresses lead on, 404 works, hidden files closed, no search engine block.
+  - Test copies: VERIFIED, the dev address and Vercel both send `noindex`.
+  - All eight pages opened on the public address in a real browser, two at phone width and the rest at laptop width: VERIFIED. Form writes the right WhatsApp, SMS and email message, phone menu opens: VERIFIED. Nothing was sent.
+  - The six videos: PARTIALLY VERIFIED. YouTube lists all six as public. They opened from the test copy in desktop Chrome earlier the same day (V-011). Not played from the public address, because YouTube refuses the test browser.
+  - A real phone, Safari and Firefox: NOT VERIFIED.
