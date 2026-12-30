@@ -28,3 +28,5 @@ Rejected: a full-width action photo with a headline on it (every club site has o
 **D-020 (2026-12-30). Children's faces may appear; replaces D-003, D-011 and D-013.** Reason: P-004. Limits that stay: no full name, age or school beside a face, no picture of a child hurt, upset or undressed, and the gallery page tells families how to have a picture taken down.
 
 **D-021 (2026-12-30). No stand-ins.** What the academy has not published is left out: training days, fees, staff names, trial rules, the safety policy. Pages For parents, Child safety and the four story pages are folded into Join, News and Matches, and their old addresses lead there.
+
+**D-022 (2026-12-30). The holiday kits become a week.** Five blocks, shirt colour above and sock colour below, on the Training page. It is the academy's own rule, useful to a parent, and no other academy site has it. It carries its date, because the next holiday may differ. Pictures from Spain that show only another club's children were left out.

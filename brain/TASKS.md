@@ -18,3 +18,5 @@
 - **T-010 (2026-12-30)** The academy confirms: WhatsApp on the phone number; what the IberCup medals were for; the full name (Kensington Academy or Kensington Football Academy); training days and fees; that every family pictured agrees. Open.
 - **T-011 (2026-12-30)** Collect the pictures and captions from the accounts that need a sign-in, and swap in original files. Open.
 - **T-012 (2026-12-30)** A child safety page, once the academy has its own policy to publish. Open.
+- **T-011, amended 2026-12-30** TikTok done. Instagram past its first 24 posts, and LinkedIn, need a sign-in. Open.
+- **T-013 (2026-12-30)** The academy confirms: the two under 13 results that differ, who travelled to Spain, and this holiday's training days. Open.
