@@ -4,6 +4,14 @@ Options -Indexes
 AddDefaultCharset UTF-8
 ErrorDocument 404 /404.html
 
+# www leads to the address without it.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+  RewriteCond %{REQUEST_URI} !^/\.well-known/
+  RewriteRule ^ https://%1%{REQUEST_URI} [L,R=301]
+</IfModule>
+
 # Addresses from the first preview lead to the page that took over.
 RedirectMatch 301 "^/(parents|safety)(/.*)?$" "/join/"
 RedirectMatch 301 "^/news/[a-z0-9-]+/?$" "/news/"
@@ -22,6 +30,9 @@ RedirectMatch 404 "/\.(?!well-known(/|$))"
   Header always set X-Frame-Options "DENY"
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
   Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+  # A test copy on a dev address stays out of search engines.
+  SetEnvIfNoCase Host "\.dev\." testcopy
+  Header always set X-Robots-Tag "noindex, nofollow" env=testcopy
   # Pages, styles and scripts are checked for a newer copy on each visit. Pictures and fonts are kept for a week.
   Header set Cache-Control "no-cache"
   <FilesMatch "\.(webp|png|svg|woff2)$">

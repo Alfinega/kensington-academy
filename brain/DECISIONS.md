@@ -40,3 +40,5 @@ What was wrong with the second design: every page used the same recipe (a flat b
 - One movement: the player steps up once when the page opens, and not at all for people who ask for less motion.
 - Fewer pictures, 45 files instead of 58, larger, and none stretched. The four facts a parent looks for stand right under the first block. The form is on the first screen of Join us.
 Rejected: a line-up of all the cutouts, smallest to tallest, because it would put children together who were never photographed together; slashes from the match shirt behind the name, because they made it hard to read.
+
+**D-024 (2026-12-30). One branch serves the public site and the test copies.** The preview line and the `noindex` line are gone from the pages. The test copies are kept out of search engines by a header instead: `.htaccess` sends it on addresses that hold `.dev.`, and `vercel.json` sends it always. The address without www is the main one. Replaces the launch step in R-007.

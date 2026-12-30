@@ -9,3 +9,5 @@
 **S-006 (2026-12-30). Before the third design.** Commit `c954783`. To bring it back: `git checkout c954783 -- public_html tools README.md`, commit, push, then Update from Remote in cPanel.
 
 **S-007 (2026-12-30).** Third design live from `alffy` on both addresses, commit `ca241e4`.
+
+**S-008 (2026-12-30). Before going public.** Commit `263560b`, the third design with its preview marks.

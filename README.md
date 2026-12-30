@@ -34,9 +34,9 @@ Then check that `https://` opens. Most accounts issue the certificate by themsel
 - **The first block** is a shirt: a title of two short lines (`print`) and a player cut out of one photo (`cut-*.webp`, with a see-through ground) standing in front of it.
 - **After an edit:** `python3 tools/check.py` finds broken links, unclosed tags and pages whose header or footer differ. It needs Python 3 and nothing else.
 
-## When the academy approves the site
+## The public address
 
-On every page delete the preview line (`<p class="strip">`) and the `noindex` line, which keeps search engines out.
+The site's address is https://kensingtonug.com. It stands in the head of every page (`canonical` and `og:` lines), in `public_html/sitemap.xml`, in `public_html/robots.txt` and at the top of `tools/check.py`. If the address ever changes, search the folder for `kensingtonug.com` and replace it. `public_html/img/share.jpg` is the picture that shows when the link is sent on WhatsApp or Facebook. Addresses that hold `.dev.`, and the Vercel copy, tell search engines to stay out.
 
 ## Where things are
 

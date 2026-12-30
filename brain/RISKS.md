@@ -16,3 +16,5 @@
 **R-011 (2026-12-30).** WhatsApp is offered on the academy's published phone number, but nobody has confirmed that the number uses WhatsApp. SMS, email and a call stand beside it for that reason.
 
 **R-012 (2026-12-30).** Two cutouts are small, the boy on Join us (460 pixels high) and the boy on Find us (495). They are shown near that size, and look slightly soft on sharp screens. Original photos from the academy would fix it (R-010).
+
+**R-013 (2026-12-30).** The site goes public before the academy has confirmed that every family pictured agrees (R-009) and that the phone number uses WhatsApp (R-011). The owner decided this. The gallery page tells families how to have a picture taken down; a call, SMS and email stand beside WhatsApp.

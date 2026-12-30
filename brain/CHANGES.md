@@ -17,3 +17,5 @@
 - **C-015 (2026-12-30)** TikTok material added: 11 new pictures, taken from full-size originals; the week of kits; a Spain section and four Arusha pictures on Matches and trips; news of the chefs, Spain and Cascais 2027; 2021 in The years so far. The Antwerp story corrected (P-005). Files: all pages except join, contact and 404; `css/site.css`; `img/`. Verification V-010.
 
 - **C-016 (2026-12-30)** Third design, on D-023. All nine pages and `css/site.css` rewritten; `js/site.js` unchanged. New: nine cutouts (`img/cut-*.webp`), a taller Benfica picture. Removed from `img/`: the pictures no page uses any more. `tools/check.py` allows the header to wear the page's kit and Join us to leave out the invitation, and checks orange on ink. `README.md` updated. Decisions D-023, risk R-012, verification V-012. Way back: S-006.
+
+- **C-017 (2026-12-30)** Made public. Preview line and `noindex` removed from the eight pages (the 404 keeps `noindex`). New: `canonical` and sharing lines, `img/share.jpg`, `sitemap.xml`, www to non-www in `.htaccess`, the search engine header for test copies. `tools/check.py` and `README.md` follow. Decision D-024. Way back: S-008.

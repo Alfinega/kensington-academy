@@ -9,6 +9,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 SITE = Path(__file__).resolve().parent.parent / 'public_html'
+HOME = 'https://kensingtonug.com'
 VOID = set('area base br col hr img input link meta source'.split())
 bad, stand_ins, links = [], [], 0
 
@@ -61,8 +62,9 @@ for f in pages:
     text = f.read_text()
     page = Page(text)
     say = lambda m: bad.append(f'{name}: {m}')
-    preview = 'class="strip"' in text
-    if preview != bool(re.search(r'name="robots" content="noindex', text)): say('the preview line and the search engine block must go together')
+    if 'class="strip"' in text: say('the preview line is back, and this site is public')
+    if bool(re.search(r'name="robots" content="noindex', text)) != (name == '404.html'): say('only the 404 page may keep search engines out')
+    if name != '404.html' and f'rel="canonical" href="{HOME}/{name.replace("index.html", "")}"' not in text: say('the canonical address is missing or wrong')
     if len(page.find('h1')) != 1: say('needs exactly one h1')
     if not page.find('title')[0]['text'].strip(): say('no title')
     if not page.find('html')[0].get('lang'): say('no language')
@@ -80,6 +82,7 @@ for f in pages:
         if 'label' not in e['up'] and not any(l.get('for') == e.get('id') for l in page.find('label')): say(f'field with no label {e.get("id")}')
     for e in page.find('img', 'script', 'link', 'use'):
         src = e.get('src') or e.get('href')
+        if e.get('rel') == 'canonical': continue
         if src.startswith('http'): say(f'loads from outside: {src}')
         elif not exists(src): say(f'missing file {src}')
         for part in (e.get('srcset') or '').split(','):
