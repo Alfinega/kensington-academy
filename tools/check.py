@@ -47,7 +47,11 @@ def exists(address):
 
 def shared(text, part):
     block = re.search(rf'<!-- {part}: .*?<!-- END {part} -->', text, re.S)
-    return re.sub(r'\s+', ' ', block[0].replace(' aria-current="page"', '')) if block else None
+    if not block: return None
+    text = block[0].replace(' aria-current="page"', '')
+    text = re.sub(r'class="top k-\w+"', 'class="top"', text)  # the header wears the kit of its page
+    text = re.sub(r'<div class="wrap come">.*?(?=<div class="ground">)', '', text, flags=re.S)  # Join us has no invitation to join
+    return re.sub(r'\s+', ' ', text)
 
 
 pages = sorted(SITE.rglob('*.html'))
@@ -103,7 +107,7 @@ def light(h):
     return .2126 * r + .7152 * g + .0722 * b
 
 
-for a, b in [('ink', 'yellow'), ('blue', 'yellow'), ('ink', 'orange'), ('ink', 'mint'), ('white', 'blue'), ('white', 'ink'), ('soft', 'white'), ('red', 'white')]:
+for a, b in [('ink', 'yellow'), ('blue', 'yellow'), ('ink', 'orange'), ('ink', 'mint'), ('white', 'blue'), ('white', 'ink'), ('soft', 'white'), ('red', 'white'), ('orange', 'ink')]:
     x, y = sorted((light(colour[a]), light(colour[b])), reverse=True)
     if (x + .05) / (y + .05) < 4.5: bad.append(f'site.css: {a} on {b} is hard to read')
 

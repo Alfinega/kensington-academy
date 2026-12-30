@@ -31,3 +31,10 @@
   - A real phone: NOT VERIFIED.
 - **V-010 (2026-12-30, C-015)** `python3 tools/check.py --launch`: VERIFIED, 9 pages, 327 links, 0 stand-ins. 54 width checks from 320 to 1440: VERIFIED, no sideways scrolling, no script errors. Changed pages looked at by eye at 390 and 1440: VERIFIED. Form, menu and one video at a time: VERIFIED. First load on a phone: home about 730 KB, gallery about 2.7 MB. Live check: V-011.
 - **V-011 (2026-12-30, C-015, live)** cPanel copy: VERIFIED, 112 files over https identical to the repository. Vercel copy: VERIFIED, Training page identical. All six videos open from the live pages in desktop Chrome: VERIFIED. This closes the open part of V-009. A real phone: NOT VERIFIED. After this check one caption changed from "8 July 2026" to "July 2026", because the video's own title says 9 July.
+
+- **V-012 (2026-12-30, C-016)** On a copy, before going live.
+  - `python3 tools/check.py --launch`: VERIFIED, 9 pages, 326 links, 0 stand-ins, all checks passed, no picture unused.
+  - 54 width checks from 320 to 1440 in Chromium: VERIFIED, no sideways scrolling, no script errors. Looked at by eye at 320, 390, 820, 1366, 1440 and 1920. Faults found and fixed: name cut off on the home page, stretched buttons (the class `line` again, as in C-004; the row of shirts is now `week`), scores split over two lines on phones, heads cut in one team photo, buttons under the edge on short laptop screens, header too tight at 320.
+  - Form, phone menu, one video at a time: VERIFIED. Nothing was sent.
+  - First attempt to copy the design into the repository: FAILED, the copy tool was missing, and the checker had passed the old pages. Copied again, compared file by file, checked again.
+  - A real phone, Safari and Firefox: NOT VERIFIED. Live check: V-013.

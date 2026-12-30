@@ -9,7 +9,7 @@
     <!-- PREVIEW: keeps search engines out. Delete this line on every page once the academy approves the site. -->
     <meta name="robots" content="noindex, nofollow" />
 
-    <meta name="theme-color" content="#ffd21f" />
+    <meta name="theme-color" content="#74dcc8" />
     <link rel="icon" href="/icon.png" type="image/png" sizes="192x192" />
     <link rel="preload" href="/fonts/sofia-sans.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/sofia-sans-xc.woff2" as="font" type="font/woff2" crossorigin />
@@ -20,30 +20,30 @@
     <a class="skip" href="#main">Skip to the page</a>
 
     <!-- HEADER: the same on every page -->
-    <header class="top">
-      <p class="strip">Preview by Alffy for Kensington Football Academy. Not the official site yet.</p>
+    <p class="strip">Preview by Alffy for Kensington Football Academy. Not the official site yet.</p>
+    <header class="top k-mint">
       <div class="wrap bar">
         <a href="/" class="brand" aria-label="Kensington Academy, home page">
           <img src="/img/crest.webp" width="400" height="455" alt="" />
           <span class="chest"><b>Kensington</b><b>Academy</b></span>
         </a>
         <nav class="wide" aria-label="Main">
-          <a href="/academy/">The academy</a>
           <a href="/training/">Training</a>
           <a href="/tournaments/">Matches and trips</a>
+          <a href="/academy/">The academy</a>
           <a href="/news/">News</a>
-          <a href="/gallery/">Pictures and videos</a>
+          <a href="/gallery/">Pictures</a>
           <a href="/contact/">Find us</a>
         </nav>
         <a href="/join/" class="btn" aria-current="page">Join us</a>
         <details class="menu">
           <summary>Menu</summary>
           <nav aria-label="Main, small screens">
-            <a href="/academy/">The academy</a>
             <a href="/training/">Training</a>
             <a href="/tournaments/">Matches and trips</a>
+            <a href="/academy/">The academy</a>
             <a href="/news/">News</a>
-            <a href="/gallery/">Pictures and videos</a>
+            <a href="/gallery/">Pictures</a>
             <a href="/contact/">Find us</a>
             <a href="/join/" aria-current="page">Join us</a>
           </nav>
@@ -53,92 +53,95 @@
     <!-- END HEADER -->
 
     <main id="main">
-      <section class="phead orange">
+      <section class="shirt k-mint joinus">
         <div class="wrap">
-          <div>
-            <h1>Bring your child to play</h1>
-            <p class="lead">Boys and girls from 3 to 17. Tell us their age, and we will tell you the group, the days and the cost.</p>
-          </div>
-          <img src="/img/red-smile.webp" width="473" height="580" alt="A small boy in an orange top grins with one foot on the ball" />
-        </div>
-      </section>
-      <section class="band">
-        <div class="wrap two">
+          <h1 class="print"><span>Come and</span> <span>play</span></h1>
+          <img src="/img/cut-smile.webp" srcset="/img/cut-smile-s.webp 114w, /img/cut-smile.webp 190w" sizes="190px" width="190" height="460" alt="A small boy in an orange top grins with one foot on the ball" class="player" fetchpriority="high" />
           <form class="ask" id="ask-form" method="dialog">
-            <h2>Write to us</h2>
-            <label for="parent">Your name</label>
-            <input id="parent" name="parent" autocomplete="name" required maxlength="80" />
-            <label for="age">Your child’s age</label>
-            <select id="age" name="age" required>
-              <option value="" disabled selected>Choose an age</option>
-              <option value="3">3</option>
-              <option value="4">4</option>
-              <option value="5">5</option>
-              <option value="6">6</option>
-              <option value="7">7</option>
-              <option value="8">8</option>
-              <option value="9">9</option>
-              <option value="10">10</option>
-              <option value="11">11</option>
-              <option value="12">12</option>
-              <option value="13">13</option>
-              <option value="14">14</option>
-              <option value="15">15</option>
-              <option value="16">16</option>
-              <option value="17">17</option>
-            </select>
-            <label for="note">Anything you want to ask or tell the coach (optional)</label>
-            <textarea id="note" name="note" rows="3" maxlength="400"></textarea>
+            <p class="lead">Two answers, and your message to the academy writes itself.</p>
+            <div class="fields">
+              <p><label for="age">Your child’s age</label>
+              <select id="age" name="age" required>
+                <option value="" disabled selected>Choose</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+                <option value="7">7</option>
+                <option value="8">8</option>
+                <option value="9">9</option>
+                <option value="10">10</option>
+                <option value="11">11</option>
+                <option value="12">12</option>
+                <option value="13">13</option>
+                <option value="14">14</option>
+                <option value="15">15</option>
+                <option value="16">16</option>
+                <option value="17">17</option>
+              </select></p>
+              <p><label for="parent">Your name</label>
+              <input id="parent" name="parent" autocomplete="name" required maxlength="80" /></p>
+            </div>
+            <label for="note">Anything to ask or tell the coach (optional)</label>
+            <textarea id="note" name="note" rows="2" maxlength="400"></textarea>
             <button class="btn">Write my message</button>
             <div class="result" role="status" hidden>
               <strong>Your message is ready. How do you want to send it?</strong>
               <pre></pre>
               <p class="acts"><a class="btn" data-send="whatsapp" href="https://wa.me/256788495759">WhatsApp</a> <a class="btn line" data-send="sms" href="sms:+256788495759">SMS</a> <a class="btn line" data-send="email" href="mailto:kensingtonfootballacademy1@gmail.com">Email</a></p>
             </div>
-            <p class="quiet">This page keeps nothing. The message goes from your own phone.</p>
+            <p class="quiet">This page keeps nothing. You send the message from your own phone, and we answer with the group, the days and the cost.</p>
           </form>
+        </div>
+      </section>
+      <section class="band">
+        <div class="wrap trio">
           <div>
-            <h2>Or just call</h2>
+            <h2>Rather talk?</h2>
             <p class="lead"><a href="tel:+256788495759">+256 788 495759</a></p>
-            <p>Open every day from 9 am to 5 pm.</p>
-            <h3>Come and look first</h3>
-            <p>We train in Kisaasi, off the Kisaasi to Kyanja road. <a href="/contact/">How to find us</a></p>
-            <h3>If you are ever worried about a child</h3>
-            <p>Call the free Uganda child helpline, <a href="tel:116">116</a>, at any hour.</p>
+            <p>Every day from 9 am to 5 pm.</p>
+          </div>
+          <div>
+            <h2>Come and look</h2>
+            <p class="lead"><a href="/contact/">Abbasi Muluya Road, Kisaasi</a></p>
+            <p>Off the Kisaasi to Kyanja road in Kampala.</p>
+          </div>
+          <div>
+            <h2>Worried about a child?</h2>
+            <p class="lead"><a href="tel:116">116</a></p>
+            <p>The free Uganda child helpline, at any hour.</p>
           </div>
         </div>
       </section>
     </main>
 
-    <!-- FOOTER: the same on every page -->
+    <!-- FOOTER: the same on every page, apart from Join us, which leaves out the invitation -->
     <footer class="foot">
-      <div class="slash" aria-hidden="true"></div>
-      <div class="wrap footgrid">
-        <img src="/img/crest.webp" width="400" height="455" alt="Kensington Academy crest with the words Yes we can" loading="lazy" />
-        <div>
-          <p class="big">Together we grow</p>
-          <p>Kensington Football Academy<br />Abbasi Muluya Road, Kisaasi, Kampala, Uganda</p>
-          <p><a href="tel:+256788495759">+256 788 495759</a><br /><a href="mailto:kensingtonfootballacademy1@gmail.com">kensingtonfootballacademy1@gmail.com</a></p>
+      <div class="ground">
+        <div class="wrap footgrid">
+          <div>
+            <p class="big">Together we grow</p>
+            <p>Abbasi Muluya Road, Kisaasi, Kampala<br /><a href="tel:+256788495759">+256 788 495759</a><br /><a href="mailto:kensingtonfootballacademy1@gmail.com">kensingtonfootballacademy1@gmail.com</a></p>
+          </div>
+          <nav aria-label="Footer">
+            <a href="/training/">Training</a>
+            <a href="/tournaments/">Matches and trips</a>
+            <a href="/academy/">The academy</a>
+            <a href="/news/">News</a>
+            <a href="/gallery/">Pictures</a>
+            <a href="/contact/">Find us</a>
+          </nav>
+          <ul class="plain">
+            <li><a href="https://www.instagram.com/kensington_football_academy/">Instagram</a></li>
+            <li><a href="https://www.facebook.com/profile.php?id=100076117830178">Facebook</a></li>
+            <li><a href="https://www.youtube.com/@kensingtonfootballacademy2693">YouTube</a></li>
+            <li><a href="https://www.tiktok.com/@kensington24">TikTok</a></li>
+            <li><a href="https://www.threads.com/@kensington_football_academy">Threads</a></li>
+            <li><a href="https://x.com/kensingtonfoot2">X</a></li>
+          </ul>
+          <p class="small">© 2026 Kensington Academy. Pictures and videos by the academy. Website by <a href="https://alfinega.com">Alffy</a>.</p>
         </div>
-        <nav aria-label="Footer">
-          <a href="/academy/">The academy</a>
-          <a href="/training/">Training</a>
-          <a href="/tournaments/">Matches and trips</a>
-          <a href="/news/">News</a>
-          <a href="/gallery/">Pictures and videos</a>
-          <a href="/contact/">Find us</a>
-          <a href="/join/" aria-current="page">Join us</a>
-        </nav>
-        <ul class="plain">
-          <li><a href="https://www.instagram.com/kensington_football_academy/">Instagram</a></li>
-          <li><a href="https://www.facebook.com/profile.php?id=100076117830178">Facebook</a></li>
-          <li><a href="https://www.youtube.com/@kensingtonfootballacademy2693">YouTube</a></li>
-          <li><a href="https://www.tiktok.com/@kensington24">TikTok</a></li>
-          <li><a href="https://www.threads.com/@kensington_football_academy">Threads</a></li>
-          <li><a href="https://x.com/kensingtonfoot2">X</a></li>
-        </ul>
       </div>
-      <p class="wrap small">© 2026 Kensington Academy. Pictures and videos by the academy. Website by <a href="https://alfinega.com">Alffy</a>.</p>
     </footer>
     <!-- END FOOTER -->
   </body>

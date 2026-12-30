@@ -30,3 +30,13 @@ Rejected: a full-width action photo with a headline on it (every club site has o
 **D-021 (2026-12-30). No stand-ins.** What the academy has not published is left out: training days, fees, staff names, trial rules, the safety policy. Pages For parents, Child safety and the four story pages are folded into Join, News and Matches, and their old addresses lead there.
 
 **D-022 (2026-12-30). The holiday kits become a week.** Five blocks, shirt colour above and sock colour below, on the Training page. It is the academy's own rule, useful to a parent, and no other academy site has it. It carries its date, because the next holiday may differ. Pictures from Spain that show only another club's children were left out.
+
+**D-023 (2026-12-30). The design idea: every page opens as a Kensington shirt. Replaces the opening of D-019.**
+What was wrong with the second design: every page used the same recipe (a flat block with a boxed photo, white bands, an orange box); a parent on a phone passed two screens before seeing how to join; too many soft pictures at the same size.
+- The title is printed the way the name is on the academy's own chest: two lines of heavy capitals with a rule between.
+- Each page wears one kit: home, news and find us yellow, training blue, matches and pictures navy with orange print, the academy orange, join mint with red print.
+- A real player, cut out of one of the academy's photos, stands in front of the print. Each cutout holds only children who were in that photo together. Nobody is moved into a picture with somebody else, and faces, bodies and clothes are not altered. The ground is a flat colour, never another place.
+- The holiday kits (D-022) hang on a washing line as drawn shirts with their socks. The footer stands on a red sock with white hoops.
+- One movement: the player steps up once when the page opens, and not at all for people who ask for less motion.
+- Fewer pictures, 45 files instead of 58, larger, and none stretched. The four facts a parent looks for stand right under the first block. The form is on the first screen of Join us.
+Rejected: a line-up of all the cutouts, smallest to tallest, because it would put children together who were never photographed together; slashes from the match shirt behind the name, because they made it hard to read.

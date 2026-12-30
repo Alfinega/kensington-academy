@@ -14,3 +14,5 @@
 **R-010 (2026-12-30).** The pictures are screen-size copies, 440 to 1200 pixels wide. They are sharp at the sizes used, but the originals would be better on large screens. Ask the academy for them.
 
 **R-011 (2026-12-30).** WhatsApp is offered on the academy's published phone number, but nobody has confirmed that the number uses WhatsApp. SMS, email and a call stand beside it for that reason.
+
+**R-012 (2026-12-30).** Two cutouts are small, the boy on Join us (460 pixels high) and the boy on Find us (495). They are shown near that size, and look slightly soft on sharp screens. Original photos from the academy would fix it (R-010).

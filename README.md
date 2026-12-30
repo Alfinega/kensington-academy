@@ -29,8 +29,9 @@ Then check that `https://` opens. Most accounts issue the certificate by themsel
 - **A video:** copy a `<div class="video">` block and change `data-video` to the code at the end of the YouTube address.
 - **News:** copy an `<article>` in `public_html/news/index.html` to the top.
 - **Header and footer** are written out on every page, between `HEADER` and `FOOTER` marks. Change them with find and replace across the folder.
-- **Phone, WhatsApp and email** stand in the footer, on Join us, on Find us and in the orange block above the footer. Search the folder for `788` and `gmail`.
-- **Colours and layout:** `public_html/css/site.css`. The six kit colours are at the top.
+- **Phone, WhatsApp and email** stand in the footer, on Join us, on Find us and in the invitation above the footer. Search the folder for `788` and `gmail`.
+- **Colours and layout:** `public_html/css/site.css`. The kits are at the top: a page wears one through `k-yellow`, `k-blue`, `k-navy`, `k-orange` or `k-mint`, on the header and on its first block.
+- **The first block** is a shirt: a title of two short lines (`print`) and a player cut out of one photo (`cut-*.webp`, with a see-through ground) standing in front of it.
 - **After an edit:** `python3 tools/check.py` finds broken links, unclosed tags and pages whose header or footer differ. It needs Python 3 and nothing else.
 
 ## When the academy approves the site

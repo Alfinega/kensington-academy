@@ -5,3 +5,5 @@
 - **S-004 (2026-12-29)** Plain files, no build. Live from `alffy` at https://kensington.dev.alfinega.com (cPanel) and https://kensington-academy.vercel.app (Vercel). 47 tags left, waiting for the academy.
 
 **S-005 (2026-12-30). Before the second design.** The version with the shirts on the crossbar is commit `7561727`. To see or bring it back: `git checkout 7561727 -- public_html`. A tag was tried and GitHub refused it, so the commit number is the restore point.
+
+**S-006 (2026-12-30). Before the third design.** Commit `c954783`. To bring it back: `git checkout c954783 -- public_html tools README.md`, commit, push, then Update from Remote in cPanel.

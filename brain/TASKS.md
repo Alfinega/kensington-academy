@@ -20,3 +20,5 @@
 - **T-012 (2026-12-30)** A child safety page, once the academy has its own policy to publish. Open.
 - **T-011, amended 2026-12-30** TikTok done. Instagram past its first 24 posts, and LinkedIn, need a sign-in. Open.
 - **T-013 (2026-12-30)** The academy confirms: the two under 13 results that differ, who travelled to Spain, and this holiday's training days. Open.
+
+- **T-014 (2026-12-30)** Swap the two small cutouts for ones made from original photos, once the academy sends them (R-012). Open.
