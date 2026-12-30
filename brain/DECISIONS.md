@@ -42,3 +42,9 @@ What was wrong with the second design: every page used the same recipe (a flat b
 Rejected: a line-up of all the cutouts, smallest to tallest, because it would put children together who were never photographed together; slashes from the match shirt behind the name, because they made it hard to read.
 
 **D-024 (2026-12-30). One branch serves the public site and the test copies.** The preview line and the `noindex` line are gone from the pages. The test copies are kept out of search engines by a header instead: `.htaccess` sends it on addresses that hold `.dev.`, and `vercel.json` sends it always. The address without www is the main one. Replaces the launch step in R-007.
+
+**D-025 (2026-12-30). How the site is made findable.** Follows Google's guide on generative AI features, which says that this is ordinary search work and that no special files or markup are needed.
+- Titles and descriptions name the academy, the place and the ages, each page its own.
+- One `SportsActivityLocation` block, the same on the home page and on Find us, says who, where, when and how to reach the academy. Inner pages carry their path back to the home page. `tools/check.py` fails if the block says something the page does not.
+- Parents' questions are answered in plain words on Join us, visible to everyone.
+Left out on purpose: `llms.txt` (Google does not use it), `FAQPage` markup (Google stopped showing it in May 2026), ratings or reviews, a founding date, the FUFA certificate in the markup (it runs out in 2027 and would go stale unseen), and pages made only for search words.

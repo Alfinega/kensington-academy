@@ -32,6 +32,7 @@ Then check that `https://` opens. Most accounts issue the certificate by themsel
 - **Phone, WhatsApp and email** stand in the footer, on Join us, on Find us and in the invitation above the footer. Search the folder for `788` and `gmail`.
 - **Colours and layout:** `public_html/css/site.css`. The kits are at the top: a page wears one through `k-yellow`, `k-blue`, `k-navy`, `k-orange` or `k-mint`, on the header and on its first block.
 - **The first block** is a shirt: a title of two short lines (`print`) and a player cut out of one photo (`cut-*.webp`, with a see-through ground) standing in front of it.
+- **Search engines:** each page has its own `title` and `description`. The home page and Find us also hold the academy's phone, place, hours and accounts in a block marked `application/ld+json`. Change it in both when one of them changes; the check below tells you if they differ from the page. Put the new date in `lastmod` in `public_html/sitemap.xml`.
 - **After an edit:** `python3 tools/check.py` finds broken links, unclosed tags and pages whose header or footer differ. It needs Python 3 and nothing else.
 
 ## The public address

@@ -20,3 +20,5 @@
 
 - **C-017 (2026-12-30)** Made public. Preview line and `noindex` removed from the eight pages (the 404 keeps `noindex`). New: `canonical` and sharing lines, `img/share.jpg`, `sitemap.xml`, www to non-www in `.htaccess`, the search engine header for test copies. `tools/check.py` and `README.md` follow. Decision D-024. Way back: S-008.
 - **C-018 (2026-12-30)** The copy step accepts a folder that holds only Namecheap's parking page, which is what the new account came with. Nothing in it is deleted. File: `tools/cpanel-deploy.sh`.
+
+- **C-019 (2026-12-30)** Findable, on D-025. New titles, descriptions and sharing lines on eight pages; the blocks for search engines; What parents ask us on Join us; the place and the ages in Who we are; dates in News marked as dates; `lastmod` in `sitemap.xml`; a key file for IndexNow, which tells Bing and others about changed pages; a small crest (11 kB instead of 33) and a middle size of the tunnel picture. `tools/check.py` checks all of it. `README.md` follows.

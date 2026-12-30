@@ -42,3 +42,5 @@ This corrects P-002 and P-003: the December 2026 cup was in Arusha, Tanzania. Th
 **P-006 (2026-12-30).** The owner asked for the site to be made presentable with the best possible design work, and had said before that it must not look like a generic machine-made site. No fact was added or changed for the third design.
 
 **P-007 (2026-12-30).** The owner decided that the site goes live. Its public address is https://kensingtonug.com.
+
+**P-008 (2026-12-30).** The owner asked for the site to be easy to find in search engines and in AI answers (SEO, AEO, GEO). Only facts already on the site were used.

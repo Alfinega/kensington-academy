@@ -26,3 +26,6 @@
 - **T-009, amended 2026-12-30** Done. The Deploy button worked on the real main domain.
 - **T-015 (2026-12-30)** Before 16 July 2027, see that the certificate has renewed. Open.
 - **T-016 (2026-12-30)** Tell Google about the site: Search Console, and the website link on the academy's Google listing. Open, the owner decides.
+
+- **T-011, amended 2026-12-30** LinkedIn collected, kept outside this repository until the owner has looked at it. Instagram past its first 24 posts still needs a sign-in. Open.
+- **T-017 (2026-12-30)** Put C-019 on the public address, then check the blocks for search engines there. Open.

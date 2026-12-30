@@ -199,6 +199,9 @@ img, svg { display: block; width: 100%; height: auto }
 .result pre { white-space: pre-wrap; font: inherit; margin: 12px 0 }
 .trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px clamp(24px, 4vw, 64px) }
 .trio h2 { font-size: clamp(2.2rem, 3.2vw, 3rem); margin-bottom: 14px }
+.asked { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 clamp(28px, 6vw, 104px); margin-top: clamp(28px, 3vw, 44px) }
+.asked div { padding-block: 22px 26px; border-top: 1px solid var(--rule) }
+h3 { font-size: 1.375rem; line-height: 1.25; margin: 0 0 6px }
 
 .contact div { display: grid; grid-template-columns: 11rem 1fr; gap: 2px 24px; align-items: baseline; padding-block: 20px; border-bottom: 1px solid var(--rule) }
 .contact dt { color: var(--soft) }
@@ -229,7 +232,7 @@ img, svg { display: block; width: 100%; height: auto }
   .ask { grid-column: 1; grid-row: 2; margin-top: 0; margin-bottom: 28px }
 }
 @media (max-width: 860px) {
-  .pair, .childhood blockquote, .tunnel .wrap, .come, .trio, .videos { grid-template-columns: minmax(0, 1fr) }
+  .pair, .childhood blockquote, .tunnel .wrap, .come, .trio, .asked, .videos { grid-template-columns: minmax(0, 1fr) }
   .tunnel .wrap { padding: 0; gap: 0 } .tunnel .wrap > div { padding: 40px var(--gutter) 64px } .tunnel img { height: min(115vw, 720px); object-position: 50% 72% }
   .know dl { grid-template-columns: 1fr 1fr; padding-block: 24px } .know dd { font-size: 1.1875rem }
   .flip > img { order: 2 }

@@ -4,7 +4,7 @@
 python3 tools/check.py            links, headings, labels, contrast, and that the header and footer match everywhere
 python3 tools/check.py --launch   also lists the stand-ins, and fails until none are left
 """
-import re, sys
+import json, re, sys
 from html.parser import HTMLParser
 from pathlib import Path
 
@@ -12,6 +12,7 @@ SITE = Path(__file__).resolve().parent.parent / 'public_html'
 HOME = 'https://kensingtonug.com'
 VOID = set('area base br col hr img input link meta source'.split())
 bad, stand_ins, links = [], [], 0
+titles, about, business = {}, {}, {}
 
 
 class Page(HTMLParser):
@@ -82,7 +83,7 @@ for f in pages:
         if 'label' not in e['up'] and not any(l.get('for') == e.get('id') for l in page.find('label')): say(f'field with no label {e.get("id")}')
     for e in page.find('img', 'script', 'link', 'use'):
         src = e.get('src') or e.get('href')
-        if e.get('rel') == 'canonical': continue
+        if e.get('rel') == 'canonical' or e.get('type') == 'application/ld+json': continue
         if src.startswith('http'): say(f'loads from outside: {src}')
         elif not exists(src): say(f'missing file {src}')
         for part in (e.get('srcset') or '').split(','):
@@ -95,9 +96,37 @@ for f in pages:
     if marked - {here}: say(f'the menu marks the wrong page: {marked}')
     if f'href="{here}">' in (shared(text, 'HEADER') or '') and here != '/' and not marked: say('the menu does not mark this page')
     main = page.find('main')[0]['text']
+    if name != '404.html':
+        title = page.find('title')[0]['text']
+        words = next((e['content'] for e in page.find('meta') if e.get('name') == 'description'), '')
+        if title in titles: say(f'has the same title as {titles[title]}')
+        if words in about: say(f'has the same description as {about[words]}')
+        titles[title] = about[words] = name
+        if len(title) > 65: say(f'the title is long, {len(title)} letters')
+        if not 70 <= len(words) <= 170: say(f'the description has {len(words)} letters, aim for 70 to 170')
+        for key, want in (('og:title', title), ('og:description', words)):
+            if not any(e.get('property') == key and e.get('content') == want for e in page.find('meta')): say(f'{key} differs from the page')
+        # The labels for search engines may only say what the page says
+        for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', text, re.S):
+            try: graph = json.loads(block)['@graph']
+            except (ValueError, KeyError): say('the block for search engines cannot be read'); continue
+            for item in graph:
+                if item['@type'] != 'SportsActivityLocation': continue
+                business[name] = item
+                seen = re.sub(r'\s+', ' ', page.find('body')[0]['text'])
+                for fact in (item['email'], item['address']['streetAddress'], '9 am to 5 pm', '+256 788 495759'):
+                    if fact not in seen: say(f'search engines are told "{fact}", and the page does not say it')
+                if item['telephone'] != '+256788495759' or item['openingHoursSpecification']['opens'] != '09:00' or item['openingHoursSpecification']['closes'] != '17:00': say('the phone or the hours for search engines differ from the page')
+                for link in item['sameAs']:
+                    if link not in [e.get('href') for e in page.find('a')]: say(f'search engines are told of {link}, and the page does not link it')
+        if name != 'index.html' and '"BreadcrumbList"' not in text: say('the path back to the home page is missing for search engines')
     if re.search('[\u2013\u2014]', page.find('body')[0]['text']): say('contains a dash')
     if re.search(r'lorem|UGX|\bshs?\b', main, re.I): say('filler or a price')
     stand_ins += [f'{name}: {" ".join(e["text"].split())}' for e in page.all if e.get('class') == 'sample' and 'main' in e['up']]
+
+if len(business) != 2 or business.get('index.html') != business.get('contact/index.html'): bad.append('the academy\'s details for search engines must be the same on the home page and on Find us')
+listed = set(re.findall(r'<loc>(.*?)</loc>', (SITE / 'sitemap.xml').read_text()))
+if listed != {f'{HOME}/' + str(f.relative_to(SITE)).replace('index.html', '') for f in pages if f.name != '404.html'}: bad.append('sitemap.xml does not list exactly the public pages')
 
 css = (SITE / 'css/site.css').read_text()
 for u in re.findall(r'url\((/[^)]+)\)', css):
