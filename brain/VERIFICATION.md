@@ -47,3 +47,10 @@
   - All eight pages opened on the public address in a real browser, two at phone width and the rest at laptop width: VERIFIED. Form writes the right WhatsApp, SMS and email message, phone menu opens: VERIFIED. Nothing was sent.
   - The six videos: PARTIALLY VERIFIED. YouTube lists all six as public. They opened from the test copy in desktop Chrome earlier the same day (V-011). Not played from the public address, because YouTube refuses the test browser.
   - A real phone, Safari and Firefox: NOT VERIFIED.
+
+- **V-015 (2026-12-30, C-019 on the dev address, commit 5c10e2e)**
+  - Before the change, on https://kensingtonug.com: Google PageSpeed for phones gave 100 for performance, accessibility, best practices and SEO; largest paint 1.4 s. No structured data on any page. Search and AI crawlers (Google, Bing, OpenAI, Anthropic, Perplexity, Apple, Meta) get the page; the host refuses Bytespider.
+  - `python3 tools/check.py --launch`: VERIFIED, 9 pages, 331 links. It fails, as it should, when the hours in one block are changed.
+  - validator.schema.org on the dev home page: VERIFIED, 0 errors, 0 warnings.
+  - Join us on desktop and at 500 pixels: VERIFIED, the new questions fit the design.
+  - The public address: NOT VERIFIED, C-019 is not there yet (T-017).
