@@ -59,3 +59,11 @@
   - https://kensingtonug.com: VERIFIED, 103 files identical to the repository. One block for search engines on each of the eight pages, no `noindex` anywhere, robots.txt and the sitemap with eight addresses load, http and www lead to https.
   - Crawlers of Google, Bing, OpenAI, Anthropic, Perplexity and Apple: VERIFIED, all get the page.
   - IndexNow: VERIFIED, the eight addresses were accepted (202, received). That is not a promise that a search engine lists them.
+
+- **V-016, amended 2026-12-30** PageSpeed on https://kensingtonug.com, phone, 10:23 PM Kampala: VERIFIED, 100 performance, 100 accessibility, 100 best practices, 100 SEO, 2 of 2 agentic browsing; largest paint 1.4 s, blocking 0 ms, shift 0.001, speed index 2.8 s. Before C-019 (C-018 live): the same scores, possible image saving 233 KiB, now 80 KiB. These scores do not measure place in search results.
+- **V-017 (2026-12-30, C-020, commit df3d1cc)**
+  - `python3 tools/check.py --launch`: VERIFIED, 9 pages, 331 links, all checks passed, the founding date in the block matches the page.
+  - Dev address, the five changed pages at 1440 and 500 wide in a cloud browser: VERIFIED, the new pictures, news strip and year sit right, no faces cut.
+  - https://kensingtonug.com, deployed 10:25 PM: VERIFIED, 105 files identical to the repository, eight pages answer 200 with no `noindex`. The two pictures looked at on Training and Matches and trips.
+  - validator.schema.org on the public academy page: NOT VERIFIED, the site asked for a human check and was left. The block is read and compared by `tools/check.py`.
+  - A real phone, and the videos from the public address: NOT VERIFIED.

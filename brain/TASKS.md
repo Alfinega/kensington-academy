@@ -33,3 +33,6 @@
 - **T-017, amended 2026-12-30** Done, see V-016.
 - **T-018 (2026-12-30)** Put C-020 on the public address with Update from Remote and Deploy HEAD Commit. Open, needs the academy's cPanel.
 - **T-019 (2026-12-30)** The picture of the whole squad in yellow, at full size. The copy in hand is 430 pixels wide, too small to use. Open.
+
+- **T-018, amended 2026-12-30** Done 10:25 PM Kampala, see V-017.
+- **T-020 (2026-12-30)** For the owner: the website link on the academy's Google listing, Google Search Console with `sitemap.xml`, and the link in the academy's social profiles. Open.

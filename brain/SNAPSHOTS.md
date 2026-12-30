@@ -13,3 +13,5 @@
 **S-008 (2026-12-30). Before going public.** Commit `263560b`, the third design with its preview marks.
 
 **S-009 (2026-12-30).** Public at https://kensingtonug.com, commit `293b28a`. Before it, the domain showed only Namecheap's parking page, which is still in its folder, unused.
+
+**S-010 (2026-12-30).** Public at https://kensingtonug.com, commit `df3d1cc`. The version before the LinkedIn additions is `40a1100`. To bring it back: `git checkout 40a1100 -- public_html tools`, commit, push, then Update from Remote and Deploy HEAD Commit.

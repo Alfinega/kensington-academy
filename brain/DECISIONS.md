@@ -48,3 +48,5 @@ Rejected: a line-up of all the cutouts, smallest to tallest, because it would pu
 - One `SportsActivityLocation` block, the same on the home page and on Find us, says who, where, when and how to reach the academy. Inner pages carry their path back to the home page. `tools/check.py` fails if the block says something the page does not.
 - Parents' questions are answered in plain words on Join us, visible to everyone.
 Left out on purpose: `llms.txt` (Google does not use it), `FAQPage` markup (Google stopped showing it in May 2026), ratings or reviews, a founding date, the FUFA certificate in the markup (it runs out in 2027 and would go stale unseen), and pages made only for search words.
+
+**D-026 (2026-12-30). The founding date is in after all.** Amends D-025: the academy's own LinkedIn page states it and the owner approved it (P-009). It stands in words on The academy, and in that page's block as a short `Organization` entry with the same `@id`, so the full block on the home page and Find us stays the same. New pictures are shown no larger than their own size (`.inset`), because the copies are small.
