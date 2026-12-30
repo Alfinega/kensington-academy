@@ -54,3 +54,8 @@
   - validator.schema.org on the dev home page: VERIFIED, 0 errors, 0 warnings.
   - Join us on desktop and at 500 pixels: VERIFIED, the new questions fit the design.
   - The public address: NOT VERIFIED, C-019 is not there yet (T-017).
+
+- **V-016 (2026-12-30, C-019 public at commit 40a1100, 10:18 PM Kampala)**
+  - https://kensingtonug.com: VERIFIED, 103 files identical to the repository. One block for search engines on each of the eight pages, no `noindex` anywhere, robots.txt and the sitemap with eight addresses load, http and www lead to https.
+  - Crawlers of Google, Bing, OpenAI, Anthropic, Perplexity and Apple: VERIFIED, all get the page.
+  - IndexNow: VERIFIED, the eight addresses were accepted (202, received). That is not a promise that a search engine lists them.

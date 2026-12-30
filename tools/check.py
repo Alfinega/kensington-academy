@@ -5,6 +5,7 @@ python3 tools/check.py            links, headings, labels, contrast, and that th
 python3 tools/check.py --launch   also lists the stand-ins, and fails until none are left
 """
 import json, re, sys
+from datetime import date
 from html.parser import HTMLParser
 from pathlib import Path
 
@@ -111,6 +112,7 @@ for f in pages:
             try: graph = json.loads(block)['@graph']
             except (ValueError, KeyError): say('the block for search engines cannot be read'); continue
             for item in graph:
+                if 'foundingDate' in item and date.fromisoformat(item['foundingDate']).strftime('%-d %B %Y') not in page.find('body')[0]['text']: say('search engines are told a founding date that the page does not say')
                 if item['@type'] != 'SportsActivityLocation': continue
                 business[name] = item
                 seen = re.sub(r'\s+', ' ', page.find('body')[0]['text'])

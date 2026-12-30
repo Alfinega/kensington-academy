@@ -29,3 +29,7 @@
 
 - **T-011, amended 2026-12-30** LinkedIn collected, kept outside this repository until the owner has looked at it. Instagram past its first 24 posts still needs a sign-in. Open.
 - **T-017 (2026-12-30)** Put C-019 on the public address, then check the blocks for search engines there. Open.
+
+- **T-017, amended 2026-12-30** Done, see V-016.
+- **T-018 (2026-12-30)** Put C-020 on the public address with Update from Remote and Deploy HEAD Commit. Open, needs the academy's cPanel.
+- **T-019 (2026-12-30)** The picture of the whole squad in yellow, at full size. The copy in hand is 430 pixels wide, too small to use. Open.

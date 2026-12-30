@@ -116,6 +116,9 @@ img, svg { display: block; width: 100%; height: auto }
 .pair.mid { align-items: center }
 .text { display: grid; gap: 20px; justify-items: start }
 .pair h2 { max-width: 11em }
+.inset { width: 100%; max-width: 485px }
+h2 + .inset { margin-top: 28px; max-width: 413px }
+.text h2 + .inset { margin-top: 0 }
 .ticks { padding-left: 1.1em }
 .ticks li + li { margin-top: 6px }
 .ticks ::marker { color: var(--red) }
