@@ -38,3 +38,4 @@
   - Form, phone menu, one video at a time: VERIFIED. Nothing was sent.
   - First attempt to copy the design into the repository: FAILED, the copy tool was missing, and the checker had passed the old pages. Copied again, compared file by file, checked again.
   - A real phone, Safari and Firefox: NOT VERIFIED. Live check: V-013.
+- **V-013 (2026-12-30, C-016, live at commit ca241e4)** cPanel copy: VERIFIED, 98 files over https identical to the repository, 404 works, http goes to https, old addresses lead on. Vercel copy: VERIFIED for the home page, the stylesheet and one new picture. Live home page looked at in desktop Chrome at 1440: VERIFIED. The six videos: their codes are unchanged since V-011 and were not played again. A real phone: NOT VERIFIED (T-007).
