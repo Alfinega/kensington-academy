@@ -52,3 +52,5 @@ Left out on purpose: `llms.txt` (Google does not use it), `FAQPage` markup (Goog
 **D-026 (2026-12-30). The founding date is in after all.** Amends D-025: the academy's own LinkedIn page states it and the owner approved it (P-009). It stands in words on The academy, and in that page's block as a short `Organization` entry with the same `@id`, so the full block on the home page and Find us stays the same. New pictures are shown no larger than their own size (`.inset`), because the copies are small.
 
 **D-027 (2027-01-01). The Facebook finds.** The second 2022 title stands on Matches and trips and in The years so far. Johannesburg and the Uganda Cancer Institute stand in News and in The years so far, with their pictures. All four pictures are in Pictures, the last three under More days together. The two players stand in Who we are, without names or ages. Pictures are the academy's own, cropped only; the Johannesburg one was made a little lighter as a whole.
+
+**D-027, amended 2027-01-01.** In Pictures all four stand together under More days together: on a row of its own under Training in Kisaasi, the portrait was cut through the faces.
