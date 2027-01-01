@@ -67,3 +67,10 @@
   - https://kensingtonug.com, deployed 10:25 PM: VERIFIED, 105 files identical to the repository, eight pages answer 200 with no `noindex`. The two pictures looked at on Training and Matches and trips.
   - validator.schema.org on the public academy page: NOT VERIFIED, the site asked for a human check and was left. The block is read and compared by `tools/check.py`.
   - A real phone, and the videos from the public address: NOT VERIFIED.
+
+- **V-018 (2027-01-01, C-021 and C-022, commit 4155131)**
+  - `python3 tools/check.py --launch`: VERIFIED, 9 pages, 332 links, all checks passed.
+  - Vision, mission and objectives against the academy's poster: VERIFIED, word for word.
+  - Dev address, the four changed pages at 1440 and 500 wide in a cloud browser: VERIFIED after one fix (the portrait was cut in Pictures, FAILED at first, then moved).
+  - https://kensingtonug.com, deployed 1:28 PM: VERIFIED, 113 files identical to the repository, eight pages answer 200 with no `noindex`. The academy, Matches and trips and News looked at there.
+  - A real phone, and a fresh PageSpeed run: NOT VERIFIED.

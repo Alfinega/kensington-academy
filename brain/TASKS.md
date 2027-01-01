@@ -38,3 +38,5 @@
 - **T-020 (2026-12-30)** For the owner: the website link on the academy's Google listing, Google Search Console with `sitemap.xml`, and the link in the academy's social profiles. Open.
 
 - **T-021 (2027-01-01)** Put C-021 on the public address with Update from Remote and Deploy HEAD Commit. Open, needs the academy's cPanel.
+- **T-021, amended 2027-01-01** Done 1:28 PM Kampala, with C-022, see V-018.
+- **T-022 (2027-01-01)** For the academy: the website and WhatsApp buttons on its Facebook page lead to the wrong places and need its own hand. Open.

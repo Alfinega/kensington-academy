@@ -15,3 +15,5 @@
 **S-009 (2026-12-30).** Public at https://kensingtonug.com, commit `293b28a`. Before it, the domain showed only Namecheap's parking page, which is still in its folder, unused.
 
 **S-010 (2026-12-30).** Public at https://kensingtonug.com, commit `df3d1cc`. The version before the LinkedIn additions is `40a1100`. To bring it back: `git checkout 40a1100 -- public_html tools`, commit, push, then Update from Remote and Deploy HEAD Commit.
+
+**S-011 (2027-01-01).** Public at https://kensingtonug.com, commit `4155131`. The version before the Facebook finds and the vision is `df3d1cc`. To bring it back: `git checkout df3d1cc -- public_html tools`, remove the four new pictures, commit, push, then Update from Remote and Deploy HEAD Commit.
