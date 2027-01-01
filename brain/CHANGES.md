@@ -26,3 +26,5 @@
 - **C-020 (2026-12-30)** The LinkedIn finds: 2017 in The years so far, the founding date in Who we are and in the block for search engines on that page, the under 13 win in News, a coach with the youngest on Training and in Pictures, and the 2022 cup being lifted on Matches and trips. New: `img/coach-clap.webp`, `img/trophy-lift.webp`, `.inset` in `css/site.css`. A mouse pointer from the screen copy was covered with grass in the coach picture; no person was touched. `tools/check.py` checks the founding date against the page.
 
 - **C-021 (2027-01-01)** The Facebook finds, on P-010 and D-027. `academy/`, `tournaments/`, `news/`, `gallery/` and `sitemap.xml` changed. New: `img/african-hearts`, `img/johannesburg`, `img/cancer-institute`, `img/two-girls`, each with a 560 pixel copy. No change to the styles.
+
+- **C-022 (2027-01-01)** The academy's vision, mission and five objectives on The academy, above the five values, in its own words (P-011). `.aims` in `css/site.css`. Same release as C-021.

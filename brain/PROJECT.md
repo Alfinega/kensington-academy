@@ -47,3 +47,5 @@ This corrects P-002 and P-003: the December 2026 cup was in Arusha, Tanzania. Th
 **P-009 (2026-12-30). Facts from the academy's LinkedIn page, approved by the owner for the site.** Founded on 18 November 2017 by Mr. Kasule (the page's own headline). Under 13 friendly at home, 18 November 2026: Kensington 18, Bremen Soccer Project 3 (the academy's result poster). Two posts there place the December 2026 cup in Kenya; the site keeps Arusha, Tanzania, from the cup's own schedule (P-004).
 
 **P-010 (2027-01-01). Facts from the academy's Facebook page, approved by the owner for the site.** Winners of the African Hearts Youth League 2022 (banner and trophy plate in the academy's own pictures; the age group cannot be read, so the site does not say one). A trip to a tournament in Johannesburg, posts of 30 March 2026 (no result given, so none is shown). Donations brought to the Uganda Cancer Institute, post of 30 May 2025. A picture of two players in kit, post of 23 September 2024.
+
+**P-011 (2027-01-01). Vision, mission and five objectives.** Word for word from the academy's own poster on its Facebook page (picture 1121561453724439), approved by the owner for the site.

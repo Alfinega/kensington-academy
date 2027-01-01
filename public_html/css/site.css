@@ -122,6 +122,8 @@ h2 + .inset { margin-top: 28px; max-width: 413px }
 .ticks { padding-left: 1.1em }
 .ticks li + li { margin-top: 6px }
 .ticks ::marker { color: var(--red) }
+.aims { display: grid; gap: clamp(36px, 4vw, 60px) }
+.aims .pair { border-top: 1px solid var(--rule); padding-top: 28px }
 
 /* The week as five shirts on a line */
 .kits { overflow: hidden }
